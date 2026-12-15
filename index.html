@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bo · Founding Marketing OS</title>
+<meta name="claude:search" content="A founding marketing operating system proposed for Bo, the health and wellness app. It gathers company research, a growth model with a calculator, five marketing engines, experiments with kill rules, a 90-day plan and a Monday scoreboard. Light paper and mint design with serif headlines and message bubbles. Also called a GTM OS or marketing plan.">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Montserrat:wght@800&family=DM+Sans:opsz,wght@9..40,400..700&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f7f6f3;--card:#fff;--ink:#282828;--mut:#77756f;--line:#dedcd5;--mint:#20c997;--deep:#147b5d;--tint:#e3f6ef;--blue:#0078ff;--grey:#e9e9eb;--pur:#b772ea;--purt:#f6ecfd;--warn:#fc4c02;--serif:"Newsreader","Times New Roman",serif;--sans:"DM Sans",system-ui,sans-serif;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+button,input,select{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:300;letter-spacing:-.01em;margin:0;text-wrap:balance}
+em{font-style:italic}
+.app{display:grid;grid-template-columns:248px minmax(0,1fr);min-height:100vh}
+aside{position:sticky;top:0;height:100vh;overflow:auto;padding:22px 14px;border-right:.5px solid var(--ink);display:flex;flex-direction:column;gap:4px;background:var(--paper)}
+.brand{display:flex;align-items:baseline;gap:10px;padding:0 10px 16px}
+.brand b{font:400 38px/1 var(--serif);letter-spacing:-.03em}
+.brand span{font-size:11px;color:var(--mut);line-height:1.25}
+.grp{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);padding:14px 10px 5px}
+nav{display:flex;flex-direction:column;gap:1px}
+nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:6px;color:var(--ink);text-decoration:none;font-size:14px;transition:background .2s,transform .2s var(--ease),color .2s}
+nav a i{width:6px;height:6px;border-radius:50%;background:var(--line);flex:none;transition:background .2s,transform .3s var(--ease)}
+nav a:hover{background:#edebe5;transform:translateX(2px)}
+nav a.on{background:linear-gradient(135deg,var(--mint),var(--deep));color:#fff;box-shadow:0 6px 16px -8px var(--deep)}nav a.on i{background:#fff;transform:scale(1.5);box-shadow:0 0 0 4px #ffffff33}
+.foot{margin-top:auto;padding:14px 10px 0;font-size:11.5px;color:var(--mut);display:flex;flex-direction:column;gap:9px}
+.tog{display:flex;align-items:center;justify-content:space-between;gap:8px;border:.5px solid var(--ink);background:var(--card);border-radius:6px;padding:7px 10px;cursor:pointer;font-size:12.5px;transition:background .2s}
+.tog:hover{background:var(--tint)}.tog u{width:26px;height:15px;border-radius:9px;background:var(--line);position:relative;transition:background .25s;text-decoration:none}
+.tog u:after{content:"";position:absolute;top:2px;left:2px;width:11px;height:11px;border-radius:50%;background:#fff;transition:transform .25s var(--ease)}
+.tog.on u{background:var(--mint)}.tog.on u:after{transform:translateX(11px)}
+main{padding:34px clamp(18px,4vw,56px) 90px;max-width:1180px;width:100%}
+.view{animation:in .45s var(--ease)}@keyframes in{from{opacity:0;transform:translateY(10px)}}
+.eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--deep);font-weight:600;margin-bottom:10px}
+.view>h1{font-size:clamp(34px,4.6vw,56px);line-height:1.02;margin-bottom:12px}
+.lede{font-size:17px;color:#4c4b47;max-width:62ch;margin:0 0 28px}
+h2{font-size:28px;line-height:1.1;margin:38px 0 14px}h3{font-size:21px;line-height:1.15;margin-bottom:6px}
+.grid{display:grid;gap:14px}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{background:var(--card);border:.5px solid var(--ink);border-radius:6px;padding:18px;transition:transform .3s var(--ease),box-shadow .3s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 34px -16px #20c997aa;border-color:var(--deep)}
+.card p{margin:6px 0 0;color:#55534e}.card ul{margin:8px 0 0;padding-left:18px;color:#55534e}.card li{margin:3px 0}
+.stat b{display:block;font:300 44px/1 var(--serif);letter-spacing:-.02em}.stat>span:not(.src){display:block;margin-top:8px;font-size:13px;color:var(--mut)}
+.src{display:inline-block;font-size:10.5px;border:.5px solid var(--line);border-radius:99px;padding:1px 8px;color:var(--mut);margin-top:8px;text-decoration:none;transition:border-color .2s,color .2s}a.src:hover{border-color:var(--deep);color:var(--deep)}
+.tag{display:inline-block;font-size:11px;font-weight:600;border-radius:99px;padding:2px 9px;background:var(--tint);color:var(--deep)}
+.tag.a{background:var(--purt);color:#7b35b3}.tag.w{background:#ffeadf;color:#b53a05}
+.hero{border-radius:8px;background:linear-gradient(180deg,var(--mint),var(--deep));color:#fff;padding:clamp(22px,4vw,46px);display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center;overflow:hidden;position:relative}
+.hero h1{font-size:clamp(40px,5.6vw,76px);line-height:.95;font-style:italic;font-weight:400}
+.hero p{font-size:17px;max-width:44ch;margin:16px 0 22px;color:#eafaf4}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--paper);color:var(--ink);border:.5px solid var(--ink);border-radius:5px;padding:10px 16px;text-decoration:none;font-weight:600;font-size:14px;cursor:pointer;transition:transform .2s var(--ease),background .2s}
+.btn:hover{transform:translateY(-2px);background:#fff}.btn:active{transform:scale(.97)}.btn.g{background:transparent;color:#fff;border-color:#ffffff88}
+.phone{background:#fff;border-radius:26px;padding:16px 14px;min-height:300px;display:flex;flex-direction:column;gap:7px;box-shadow:0 30px 60px -30px #0b3b2d;color:var(--ink)}
+.phone small{text-align:center;color:var(--mut);font-size:11px;margin-bottom:4px}
+.bub{max-width:84%;padding:8px 13px;border-radius:18px;font-size:14px;line-height:1.35;animation:pop .4s var(--ease) both}
+@keyframes pop{from{opacity:0;transform:translateY(8px) scale(.94)}}
+.bub.bo{background:var(--grey);align-self:flex-start;border-bottom-left-radius:5px}.bub.me{background:var(--blue);color:#fff;align-self:flex-end;border-bottom-right-radius:5px}
+.dots{display:inline-flex;gap:4px;padding:3px 0}.dots i{width:6px;height:6px;border-radius:50%;background:#9b9ba0;animation:bl 1s infinite}.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}@keyframes bl{50%{opacity:.25;transform:translateY(-2px)}}
+table{width:100%;border-collapse:collapse;background:var(--card);border:.5px solid var(--ink);border-radius:6px;overflow:hidden;font-size:14px}
+th,td{text-align:left;padding:11px 14px;border-bottom:.5px solid var(--line);vertical-align:top}th{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);font-weight:600;background:#fbfaf8}
+tr:last-child td{border-bottom:0}tbody tr{transition:background .2s}
+.tl{position:relative;padding-left:22px;display:flex;flex-direction:column;gap:12px}.tl:before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:1px;background:var(--ink)}
+.tl div{position:relative}.tl div:before{content:"";position:absolute;left:-21px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--mint);border:.5px solid var(--ink)}
+.tl b{font-weight:600}.tl span{color:var(--mut);font-size:13px;display:block}
+.note{border-left:3px solid var(--mint);background:var(--tint);padding:12px 16px;border-radius:0 6px 6px 0;font-size:14px;margin:16px 0}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.sl{display:grid;grid-template-columns:1fr auto;gap:2px 10px;margin-bottom:13px;font-size:13.5px}.sl output{font-weight:700;font-variant-numeric:tabular-nums}
+.sl input{grid-column:1/3;width:100%;accent-color:var(--deep)}
+.out{background:var(--ink);color:#fff;border-radius:6px;padding:20px;display:flex;flex-direction:column;gap:14px}
+.out div{display:flex;justify-content:space-between;align-items:baseline;border-bottom:.5px solid #ffffff22;padding-bottom:10px}.out div:last-child{border:0;padding:0}
+.out b{font:300 32px/1 var(--serif);color:var(--mint);font-variant-numeric:tabular-nums}.out span{font-size:13px;color:#cfcdc7}
+.loop{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}.loop span{background:var(--tint);border-radius:99px;padding:4px 11px;font-size:12.5px;color:var(--deep);font-weight:600}.loop i{color:var(--mut);font-style:normal}
+details{background:var(--card);border:.5px solid var(--ink);border-radius:6px;margin-bottom:10px;overflow:hidden;transition:box-shadow .3s}details[open]{box-shadow:0 10px 28px -16px #14382c55}
+summary{list-style:none;cursor:pointer;padding:16px 18px;display:flex;align-items:center;gap:14px}summary::-webkit-details-marker{display:none}
+summary b{font:300 23px/1.1 var(--serif);flex:1}summary:after{content:"+";font:300 26px/1 var(--serif);transition:transform .3s var(--ease)}details[open] summary:after{transform:rotate(45deg)}
+.num{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--mint),var(--deep));color:#fff;display:grid;place-items:center;font-size:13px;font-weight:600;flex:none}
+.dbody{padding:0 18px 18px 62px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 26px}.dbody h4{margin:0 0 3px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--deep)}.dbody p{margin:0;color:#55534e;font-size:14px}
+.w2h{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:.5px solid var(--line);border-radius:6px;overflow:hidden}.w2h div{background:#fbfaf8;padding:11px 13px;transition:background .2s}.w2h div:hover{background:var(--tint)}.w2h div:last-child{background:var(--ink);grid-column:span 2}.w2h div:last-child h4{color:var(--mint)}.w2h div:last-child p{color:#fff}.sw{height:64px;border-radius:5px;border:.5px solid var(--ink);margin-bottom:8px}
+.st{border:.5px solid var(--ink);border-radius:99px;background:var(--card);padding:3px 11px;font-size:12px;font-weight:600;cursor:pointer;transition:background .2s,color .2s,transform .15s}.st:active{transform:scale(.94)}
+.st[data-s="1"]{background:var(--blue);color:#fff;border-color:var(--blue)}.st[data-s="2"]{background:var(--mint);border-color:var(--deep)}.st[data-s="3"]{background:var(--ink);color:#fff}
+.chk{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:.5px solid var(--line);cursor:pointer;font-size:14px}.chk:last-child{border:0}
+.chk input{appearance:none;width:17px;height:17px;border:.5px solid var(--ink);border-radius:50%;flex:none;margin:2px 0 0;cursor:pointer;transition:background .2s,transform .25s var(--ease)}
+.chk input:checked{background:var(--mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.6 2.6L12 5.5' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E") center/cover;transform:scale(1.1)}
+.chk input:checked+span{color:var(--mut);text-decoration:line-through}
+.bar{height:5px;background:var(--line);border-radius:9px;overflow:hidden;margin:8px 0 12px}.bar i{display:block;height:100%;background:var(--mint);width:0;transition:width .5s var(--ease)}
+.sb input{width:100%;border:0;border-bottom:1px dashed var(--line);background:transparent;font:300 30px/1.1 var(--serif);padding:2px 0;outline:none;transition:border-color .2s}.sb input:focus{border-color:var(--deep)}.sb input::placeholder{color:#c9c6bd}
+.q{width:100%;border:.5px solid var(--ink);border-radius:6px;background:var(--card);padding:13px 16px;font-size:16px;outline:none;transition:box-shadow .2s}.q:focus{box-shadow:0 0 0 4px #20c99733}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 18px}.chips button{border:.5px solid var(--line);background:transparent;border-radius:99px;padding:3px 11px;font-size:12.5px;cursor:pointer;color:var(--mut);transition:all .2s}.chips button:hover{border-color:var(--ink);color:var(--ink)}
+.ans{border-left:3px solid var(--mint)}.ans .say{font:400 20px/1.3 var(--serif);font-style:italic;margin:4px 0 8px}.ans .pt{font-size:12.5px;color:var(--mut);margin-top:8px;font-style:italic}
+.ans.top{box-shadow:0 0 0 2px var(--mint)}
+.rib{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:14px;scrollbar-width:none}.rib span{flex:none;font-size:12px;border:.5px solid var(--line);border-radius:99px;padding:3px 10px;background:var(--card)}.rib b{font-weight:700}
+.lock{font-size:10px;background:var(--pur);color:#fff;border-radius:99px;padding:1px 7px;margin-left:auto}
+
+footer{margin-top:60px;font-size:12px;color:var(--mut);border-top:.5px solid var(--line);padding-top:14px}
+
+
+.line{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2.2fr);gap:22px;align-items:start;margin-bottom:26px}
+.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.post{aspect-ratio:4/5;border-radius:10px;border:.5px solid var(--ink);overflow:hidden;position:relative;display:flex;flex-direction:column;padding:16px;transition:transform .35s var(--ease),box-shadow .35s}
+.post:hover{transform:translateY(-6px) rotate(-1deg);box-shadow:0 22px 40px -22px #0b3b2d}
+.post:nth-child(2):hover{transform:translateY(-6px) rotate(1deg)}
+.post .bub{font-size:12.5px;padding:6px 11px;animation:none}
+.p-dark{background:#000;gap:7px;justify-content:center}.p-dark .bub.bo{background:#26262a;color:#fff}
+.p-dark:before{content:"Bo";align-self:center;width:30px;height:30px;border-radius:50%;background:#fff;color:#000;display:grid;place-items:center;font:400 14px var(--serif);margin-bottom:6px}
+.p-photo{background:linear-gradient(160deg,#f6c98a,#e08a4b 45%,#5a3b2a);gap:7px;justify-content:flex-end}.p-photo .bub.bo{background:#fff}
+.p-split{background:#fff;gap:8px}.p-split h5{margin:0;font:600 12px var(--sans)}.p-split .two{display:grid;grid-template-columns:1fr 1fr;gap:8px;flex:1}.p-split .two .bub.bo{background:#26262a;color:#fff}.p-hand .ring b{font-size:17px}.p-split .two>div{border-radius:8px;padding:9px;display:flex;flex-direction:column;gap:6px;justify-content:center;font-size:11px;color:var(--mut)}
+.p-hand{background:#fff;font-family:Caveat,cursive;color:#111;align-items:center;justify-content:center;text-align:center;font-size:19px;line-height:1.15}
+.p-hand h5{font:700 26px/1 Caveat,cursive;margin:0 0 8px;letter-spacing:.02em}
+.p-hand .ring{border:2.5px solid #111;border-radius:48% 52% 50% 50%/52% 48% 52% 48%;padding:16px 14px;margin:6px 0;transform:rotate(-2deg)}
+.p-hand s{text-decoration-thickness:2px;color:#888}.p-hand .ok{color:var(--deep);font-weight:700}
+.p-drop{background:linear-gradient(170deg,#0f4d3b,var(--mint));color:#fff;align-items:center;justify-content:center;text-align:center;gap:10px}
+.p-drop h5{margin:0;font:800 clamp(17px,2vw,25px)/1 Montserrat,sans-serif;text-transform:uppercase;letter-spacing:-.01em}
+.p-drop .ic{width:54px;height:54px;border-radius:13px;background:#fff;color:#111;display:grid;place-items:center;font:400 26px var(--serif)}
+.p-drop p{margin:0;font:800 12.5px Montserrat,sans-serif}.p-drop .big{font:800 64px/1 Montserrat,sans-serif}
+@media(max-width:900px){.line{grid-template-columns:1fr}}
+
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;position:relative;margin:6px 0 8px}
+.flow:before{content:"";position:absolute;left:8%;right:8%;top:34px;height:2px;background:repeating-linear-gradient(90deg,var(--mint) 0 10px,transparent 10px 18px);animation:dash 1s linear infinite}
+@keyframes dash{to{background-position:18px 0}}
+.flow i.dot{position:absolute;top:29px;left:8%;width:12px;height:12px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 5px #20c99733;animation:run 5s linear infinite}
+.flow i.dot:nth-of-type(2){animation-delay:-1.6s}.flow i.dot:nth-of-type(3){animation-delay:-3.3s}
+@keyframes run{0%{left:8%;opacity:0}8%{opacity:1}92%{opacity:1}100%{left:91%;opacity:0}}
+.step{text-align:center;padding:0 8px;position:relative;z-index:1}
+.step u{display:grid;place-items:center;width:68px;height:68px;margin:0 auto 12px;border-radius:50%;background:var(--card);border:.5px solid var(--ink);font-size:26px;text-decoration:none;transition:transform .3s var(--ease),background .3s,box-shadow .3s}
+.step:hover u{transform:scale(1.12);background:var(--tint);box-shadow:0 0 0 8px #20c99722}
+.step b{display:block;font:400 19px/1.1 var(--serif)}.step span{display:block;font-size:12.5px;color:var(--mut);margin-top:4px}
+.rings{position:relative;aspect-ratio:1;width:100%;max-width:340px;margin:auto}
+.rings div{position:absolute;border-radius:50%;display:flex;justify-content:center;padding-top:14px;font-size:11px;letter-spacing:.1em;font-weight:700;color:#fff;animation:grow .9s var(--ease) both;left:50%;bottom:0;translate:-50% 0}
+.rings div:nth-child(1){width:100%;height:100%;background:#147b5d}.rings div:nth-child(2){width:66%;height:66%;background:#1aa37c;animation-delay:.15s}.rings div:nth-child(3){width:34%;height:34%;background:var(--mint);animation-delay:.3s;align-items:center;padding:0}
+@keyframes grow{from{transform:scale(.3);opacity:0}}
+.tam{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:26px;align-items:center}
+.tam .row{display:grid;grid-template-columns:54px 1fr auto;gap:4px 12px;align-items:center;padding:11px 0;border-bottom:.5px solid var(--line)}.tam .row:last-of-type{border:0}
+.tam .row b{font-size:12px;letter-spacing:.1em}.tam .row output{font:300 26px/1 var(--serif);color:var(--deep);font-variant-numeric:tabular-nums}
+.tam .row input{grid-column:2/4;width:100%;accent-color:var(--deep)}.tam .row small{color:var(--mut);font-size:12.5px}.tam .row small em{display:block;font-style:normal;color:var(--deep);font-weight:600;margin-top:2px}
+@media(max-width:900px){.flow{grid-template-columns:1fr 1fr;gap:18px}.flow:before,.flow i.dot{display:none}.tam{grid-template-columns:1fr}}
+
+.clh{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:34px 0 12px}.clh h3{font-size:30px}.clh p{margin:0;color:var(--mut);flex:1;min-width:260px}.clh small{font-size:12px;color:var(--deep);font-weight:600}
+.pp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.po{aspect-ratio:4/5;border-radius:14px;overflow:hidden;position:relative;background:#111;color:#fff;container-type:inline-size;box-shadow:0 1px 0 #0001;transition:transform .5s var(--ease),box-shadow .5s}
+.po:hover{transform:translateY(-8px);box-shadow:0 34px 50px -30px #0b3b2dcc}
+.po>img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}.po:hover>img.bg{transform:scale(1.06)}
+.po .sh{position:absolute;inset:0;background:linear-gradient(180deg,#0000 35%,#000c)}.po .sh.t{background:linear-gradient(180deg,#0009,#0000 45%,#0000 60%,#000a)}
+.po .in{position:absolute;inset:0;padding:7cqw;display:flex;flex-direction:column}
+.po .wm{font:400 8cqw/1 var(--serif);letter-spacing:-.03em}
+.po h4{font:300 10.5cqw/1.02 var(--serif);margin:0;letter-spacing:-.01em;text-wrap:balance}.po h4 em{font-weight:400}
+.po .qt{font:400 7.4cqw/1.14 var(--serif);font-style:italic;margin:0;text-wrap:balance}
+.po .who{font:600 3.5cqw/1.3 var(--sans);margin-top:3cqw;display:flex;align-items:center;gap:2cqw}.po .who:before{content:"";width:6cqw;height:1px;background:currentColor}
+.po .bb{font:400 3.9cqw/1.3 var(--sans);padding:2.4cqw 3.6cqw;border-radius:5cqw;max-width:82%;box-shadow:0 2cqw 5cqw #0004}
+.po .bb.bo{background:#fff;color:#111;align-self:flex-start;border-bottom-left-radius:1.4cqw}.po .bb.me{background:var(--blue);color:#fff;align-self:flex-end;border-bottom-right-radius:1.4cqw}
+.po .st{display:flex;flex-direction:column;gap:2cqw;margin-top:auto;border:0;background:none;padding:0}
+.po.paper{background:var(--paper);color:var(--ink);border:.5px solid var(--ink)}
+.po.mint{background:linear-gradient(180deg,var(--mint),var(--deep))}
+.po .cut{position:absolute;right:-6%;bottom:0;height:78%;transition:transform 1.2s var(--ease)}.po:hover .cut{transform:scale(1.04)}
+.po .half{position:absolute;left:0;right:0;top:0;height:58%;object-fit:cover;object-position:50% 12%;width:100%}
+.orb{position:relative;flex:1;margin:2cqw 0}.orb .c{position:absolute;left:50%;top:50%;width:22cqw;height:22cqw;margin:-11cqw;border-radius:50%;background:#fff;border:.5px solid var(--ink);display:grid;place-items:center;font:400 10cqw var(--serif);color:#111;z-index:2}
+.orb .r{position:absolute;left:50%;top:50%;width:66cqw;height:66cqw;margin:-33cqw;border-radius:50%;border:1px dashed #c9c6bd;animation:spin 40s linear infinite}
+.orb .r img{position:absolute;width:13cqw;height:13cqw;object-fit:contain;border-radius:3cqw;background:#fff;box-shadow:0 2cqw 5cqw #0002;margin:-6.5cqw;animation:spin 40s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ics{display:flex;gap:2.4cqw}.ics img{width:10cqw;height:10cqw;object-fit:contain;border-radius:2.6cqw;background:#fff;padding:.6cqw}
+.brief{background:#fffffff2;color:#111;border-radius:4cqw;padding:4cqw;display:flex;flex-direction:column;gap:2.4cqw;font:500 3.7cqw/1.2 var(--sans);backdrop-filter:blur(6px)}.brief div{display:flex;align-items:center;gap:2.6cqw}.brief img{width:7.5cqw;height:7.5cqw;border-radius:2cqw;object-fit:contain}.brief b{margin-left:auto;font-weight:700}
+@media(max-width:900px){.pp{grid-template-columns:1fr}}
+
+.gantt{display:grid;grid-template-columns:190px repeat(13,minmax(0,1fr));gap:5px 0;align-items:center;font-size:12.5px;position:relative}
+.gantt .hd{font-size:10.5px;color:var(--mut);text-align:center;font-weight:600;padding-bottom:4px}
+.gantt .ph{grid-row:1;text-align:center;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;padding:5px 0;border-radius:5px;margin:0 2px 4px}
+.gantt .lb{grid-column:1;font-weight:600;padding-right:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gantt .bar{height:24px;border-radius:99px;color:#fff;font-size:11px;font-weight:600;display:flex;align-items:center;padding:0 10px;white-space:nowrap;overflow:hidden;transform-origin:left;animation:barin .8s var(--ease) both;transition:filter .2s,transform .2s var(--ease);margin:0 2px}
+.gantt .bar:hover{filter:brightness(1.1);transform:scaleY(1.15)}
+@keyframes barin{from{transform:scaleX(0);opacity:0}}
+.gantt .gl{grid-row:3/span 20;border-left:.5px dashed var(--line);height:100%;pointer-events:none}
+.five{counter-reset:f}.five .card{padding-left:64px}.five .card.nonum{padding-left:18px}.five .card.nonum:before{display:none}.five .card:before{counter-increment:f;content:counter(f);position:absolute;left:18px;top:16px;width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--mint),var(--deep));color:#fff;display:grid;place-items:center;font:400 17px var(--serif)}
+@media(max-width:900px){.gantt{grid-template-columns:110px repeat(13,minmax(0,1fr));font-size:10.5px}.gantt .bar{font-size:0;padding:0}}
+
+.clg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:center}
+.solar{position:relative;aspect-ratio:1;width:76%;max-width:400px;margin:26px auto}
+.solar .core{position:absolute;inset:38%;border-radius:50%;background:linear-gradient(135deg,var(--mint),var(--deep));color:#fff;display:grid;place-items:center;font:400 38px var(--serif);z-index:3;box-shadow:0 14px 30px -10px var(--deep)}
+.solar .wave{position:absolute;inset:38%;border-radius:50%;border:1.5px solid var(--mint);animation:wave 3.6s ease-out infinite}.solar .wave:nth-child(2){animation-delay:1.2s}.solar .wave:nth-child(3){animation-delay:2.4s}
+@keyframes wave{to{transform:scale(4.2);opacity:0}}
+.solar .ring{position:absolute;border-radius:50%;border:1px dashed #bdbab0;animation:spin 46s linear infinite}.solar .ring.a{inset:19%}.solar .ring.b{inset:0;animation-duration:70s;animation-direction:reverse}
+.solar .ring span{position:absolute;translate:-50% -50%;background:var(--card);border:.5px solid var(--ink);border-radius:99px;padding:5px 12px;font-size:12.5px;font-weight:600;white-space:nowrap;animation:spin 46s linear infinite reverse;box-shadow:0 6px 14px -8px #0b3b2d;transition:background .2s,color .2s}
+.solar .ring.b span{animation-duration:70s;animation-direction:normal;background:var(--tint);border-color:var(--deep);color:var(--deep)}
+.solar .ring span:hover{background:var(--ink);color:#fff}
+.solar:hover .ring,.solar:hover .ring span{animation-play-state:paused}
+@media(max-width:900px){.clg{grid-template-columns:1fr}}
+::selection{background:var(--mint);color:#fff}
+.view>h1 em,h2 em{color:var(--deep)}
+.brand b{position:relative}.brand b:after{content:"";position:absolute;right:-9px;top:6px;width:7px;height:7px;border-radius:50%;background:var(--mint);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #20c99788}70%{box-shadow:0 0 0 9px #20c99700}100%{box-shadow:0 0 0 0 #20c99700}}
+.rv{animation:in .55s var(--ease) both}
+.card{position:relative;background:radial-gradient(260px circle at var(--mx,-200px) var(--my,-200px),#20c99722,transparent 70%),var(--card)}
+.stat b{color:var(--deep)}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(50px);pointer-events:none;animation:drift 12s ease-in-out infinite alternate}
+.hero:before{width:380px;height:380px;background:#7df5cf66;top:-140px;left:30%}.hero:after{width:300px;height:300px;background:#0a5a4388;bottom:-140px;right:20%;animation-delay:-6s}
+@keyframes drift{to{transform:translate(70px,40px) scale(1.15)}}
+.hero>*{position:relative;z-index:1}
+.phone{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-8px)}}
+.pills{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 22px}.pills span{display:inline-flex;align-items:center;gap:7px;border:.5px solid #ffffff77;background:#ffffff1f;backdrop-filter:blur(6px);border-radius:99px;padding:4px 12px;font-size:12.5px;font-weight:600;animation:pop .5s var(--ease) both;transition:background .2s,transform .2s var(--ease)}.pills span:hover{background:#ffffff40;transform:translateY(-2px)}
+.pills i{width:6px;height:6px;border-radius:50%;background:#d6fff1;animation:pulse 2s infinite}
+summary:hover b{color:var(--deep)}summary b{transition:color .2s}
+.btn:not(.g):hover{background:#fff;box-shadow:0 8px 20px -10px #0b3b2d}
+.tag{transition:transform .2s var(--ease)}.card:hover .tag{transform:translateX(2px)}
+tbody tr:hover{background:var(--tint)}
+.loop span{transition:transform .25s var(--ease),background .2s}.loop span:hover{transform:scale(1.07);background:var(--mint);color:#fff}
+.q:focus,.sb input:focus{border-color:var(--mint)}
+.tog.on{border-color:var(--deep)}
+@media(max-width:900px){.w2h{grid-template-columns:1fr 1fr}.w2h div:last-child{grid-column:auto}.app{grid-template-columns:1fr}aside{position:sticky;height:auto;flex-direction:row;align-items:center;padding:8px 10px;border-right:0;border-bottom:.5px solid var(--ink);z-index:5;overflow-x:auto;gap:6px}.brand{padding:0 6px}.brand span,.grp,.foot span{display:none}nav{flex-direction:row}nav a{white-space:nowrap}.foot{margin:0;padding:0;flex-direction:row}.hero,.calc,.g2,.g3,.dbody{grid-template-columns:1fr}.g4{grid-template-columns:1fr 1fr}.dbody{padding-left:18px}main{padding-top:22px}}
+
+
+.clgt{font-size:clamp(44px,5.4vw,76px);line-height:.95;margin:0 0 14px}
+.fd{position:relative;aspect-ratio:1;width:84%;max-width:460px;margin:20px auto}
+.fd svg{position:absolute;inset:0}
+.fn{position:absolute;translate:-50% -50%;width:23%;aspect-ratio:1;border-radius:50%;background:linear-gradient(135deg,var(--mint),var(--deep));color:#fff;display:grid;place-items:center;font:400 clamp(15px,1.5vw,21px) var(--serif);box-shadow:0 12px 26px -12px var(--deep);animation:pop .6s var(--ease) both;transition:transform .3s var(--ease)}.fn:hover{transform:scale(1.1)}
+.ff{position:absolute;translate:-50% -50%;background:var(--card);border:.5px solid var(--ink);border-radius:8px;padding:5px 10px;text-align:center;font-size:11.5px;white-space:nowrap;animation:pop .6s var(--ease) both;box-shadow:0 8px 18px -12px #0b3b2d}
+.ff b{display:block;font-weight:700}.ff span{color:var(--mint);letter-spacing:2px;font-size:10px}.ff i{color:var(--line);font-style:normal}
+.fc{position:absolute;left:50%;top:50%;translate:-50% -50%;text-align:center;font:300 clamp(24px,2.6vw,36px)/.95 var(--serif)}.fc em{color:var(--deep)}
+.sub{margin-top:70px;padding-top:34px;border-top:.5px solid var(--ink)}.sub h2.big{font-size:clamp(32px,4vw,48px);line-height:1.02;margin:0 0 12px}
+.jump{display:flex;gap:7px;flex-wrap:wrap;margin:-12px 0 24px}.jump button{border:.5px solid var(--ink);background:var(--card);border-radius:99px;padding:5px 14px;font-size:13px;font-weight:600;cursor:pointer;transition:background .2s,color .2s,transform .2s var(--ease)}.jump button:hover{background:var(--deep);color:#fff;transform:translateY(-2px)}
+
+.logos{display:flex;align-items:center;gap:34px;flex-wrap:wrap;padding:18px 22px;background:var(--card);border:.5px solid var(--ink);border-radius:6px}.logos img{height:30px;width:auto;object-fit:contain;animation:pop .5s var(--ease) both;transition:transform .25s var(--ease)}.logos img:hover{transform:scale(1.1)}.logos span{font:600 13px var(--sans);color:var(--mut);letter-spacing:.04em;text-transform:uppercase}
+.worc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:30px;align-items:center}.worc .stat{border-top:.5px solid var(--line);padding-top:12px}.worc .stat b{font-size:40px}
+.stage{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}.stage figure{margin:0;border-radius:10px;overflow:hidden;border:.5px solid var(--ink);background:var(--card);display:flex;flex-direction:column;transition:transform .4s var(--ease),box-shadow .4s}.stage figure:hover{transform:translateY(-5px);box-shadow:0 24px 40px -26px #0b3b2d}
+.stage .s6{grid-column:span 6}.stage .s3{grid-column:span 3}
+.mos{display:grid;gap:3px;background:#fff;overflow:hidden}.mos img{width:100%;height:100%;object-fit:cover;min-height:0;transition:transform 1.2s var(--ease),filter .3s}.mos img:hover{transform:scale(1.05)}
+.stage figcaption{padding:14px 16px;display:flex;flex-direction:column;gap:3px;background:var(--card);position:relative;z-index:1}.stage figcaption img{height:24px;width:auto;align-self:flex-start;margin-bottom:6px}.stage figcaption b{font:400 21px/1.1 var(--serif)}.stage figcaption span{font-size:13px;color:var(--mut)}
+.stage .gx{flex-direction:row}.stage .gx>img{width:58%;aspect-ratio:16/9;object-fit:cover;object-position:50% 35%}.stage .gx figcaption{flex:1;justify-content:center;padding:26px 30px}.stage .gx figcaption b{font-size:30px}.stage .gx figcaption span{font-size:14px}
+.stage .lg{flex-direction:row;align-items:center}.stage .lg>div{padding:22px 34px;background:#fff;align-self:stretch;display:grid;place-items:center;border-right:.5px solid var(--line)}.stage .lg>div img{height:54px}
+@media(max-width:900px){.stage .gx{flex-direction:column}.stage .gx>img{width:100%}}
+@media(max-width:1080px){.worc{grid-template-columns:1fr}.stage .s3{grid-column:span 6}}
+.story{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.story .card{animation:pop .5s var(--ease) both;border-top:3px solid var(--mint)}.story small{font:600 11px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--deep)}.story h3{margin-top:6px}
+@media(max-width:1080px){.story{grid-template-columns:1fr 1fr}}@media(max-width:600px){.story{grid-template-columns:1fr}}
+.seg{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px}.seg button{border:.5px solid var(--ink);background:var(--card);border-radius:99px;padding:5px 14px;font:600 13px var(--sans);color:var(--ink);cursor:pointer;transition:background .2s,color .2s,border-color .2s}.seg button:hover{background:var(--tint)}.seg button.sel{background:var(--deep);color:#fff;border-color:var(--deep)}
+.tam .rings div{transition:width .6s var(--ease),height .6s var(--ease)}.tam .rings div:nth-child(1){padding-top:7px}.tam .rings div:nth-child(2){padding-top:9px}
+.tam .row small i{display:block;font-style:normal;color:var(--ink);font-variant-numeric:tabular-nums;margin-top:3px}.tam .row .src{margin:6px 4px 0 0}.tam .row .tag{margin:6px 4px 0 0;vertical-align:middle}.tam .row output{white-space:nowrap}
+main:has(#mreg){min-width:0}
+@media(max-width:600px){.tam .row{grid-template-columns:44px minmax(0,1fr)}.tam .row b{grid-row:1}.tam .row output{grid-column:2;grid-row:1}.tam .row small{grid-column:2}.tam .row input{grid-column:1/3}}
+.mkn{font-size:12.5px;color:var(--mut);margin:10px 0 0}
+td .src{margin:0 4px 4px 0}td.nm{font-variant-numeric:tabular-nums;white-space:nowrap}tr.tot td{font-weight:600;background:#fbfaf8}
+.pmw{display:grid;grid-template-columns:18px minmax(0,1fr);gap:8px}
+.pmw .py,.pmw .px{display:flex;justify-content:space-between;font:600 10.5px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--mut);white-space:nowrap}
+.pmw .py{writing-mode:vertical-rl;transform:rotate(180deg)}.pmw .px{grid-column:2}
+.pmap{position:relative;height:520px;border:.5px solid var(--ink);border-radius:8px;background:linear-gradient(var(--line),var(--line)) 50% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 0 50%/100% 1px no-repeat,#fbfaf8;overflow:hidden}
+.pmap .pq{position:absolute;right:0;top:0;width:50%;height:50%;background:var(--tint);animation:pdin .8s var(--ease) both;transform-origin:top right}
+.pmap .pq small{position:absolute;right:12px;top:10px;font:600 10.5px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--deep)}
+.pd{position:absolute;translate:-6px 50%;display:flex;align-items:center;gap:6px;border:0;background:none;padding:2px 0;font:600 12px var(--sans);color:var(--ink);cursor:pointer;white-space:nowrap;animation:pdin .6s var(--ease) both}
+.pd i{width:12px;height:12px;border-radius:50%;background:var(--card);border:.5px solid var(--ink);flex:none;transition:transform .2s var(--ease),box-shadow .2s}
+.pd.p-ai i{background:var(--pur);border-color:#7b35b3}.pd.p-shop i{background:var(--mut)}
+.pd:hover i,.pd.p-on i,.pd:focus-visible i{transform:scale(1.35);box-shadow:0 0 0 5px #28282814}.pd:focus-visible{outline:0}
+.pd.p-fl{flex-direction:row-reverse;translate:calc(-100% + 6px) 50%}
+.pd.p-bo{font:400 22px/1 var(--serif);color:var(--deep);flex-direction:row-reverse;gap:10px;translate:calc(-100% + 10px) 50%}.pd.p-bo i{width:20px;height:20px;background:var(--mint);border-color:var(--deep);box-shadow:0 0 0 7px #20c99733}
+@keyframes pdin{from{opacity:0;scale:.4}}
+.pleg{display:flex;gap:6px 16px;flex-wrap:wrap;font-size:12.5px;color:var(--mut);margin:12px 0 0 26px}.pleg span{display:inline-flex;align-items:center;gap:6px}.pleg i{width:10px;height:10px;border-radius:50%;border:.5px solid var(--ink);background:var(--card)}
+.pcap{margin:12px 0 0 26px;border:.5px solid var(--line);border-radius:8px;padding:10px 14px;font-size:14px;background:#fbfaf8;min-height:62px}.pcap b{font:400 19px/1.1 var(--serif);display:block;margin-bottom:2px}
+@media(max-width:900px){.pmap{height:460px}.pd{font-size:11px;gap:4px}.pd.p-bo{font-size:19px}.pmw .py,.pmw .px{font-size:9.5px;letter-spacing:.06em}.pleg,.pcap{margin-left:0}}
+.logos .me{display:flex;align-items:center;gap:10px;text-transform:none;letter-spacing:0;padding-right:26px;border-right:.5px solid var(--line)}.logos .me img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid var(--mint)}.logos .me b{font:400 20px var(--serif);color:var(--ink)}.logos .ac{display:flex;align-items:center;gap:8px;color:#4A4696;font:800 13px/1 Montserrat,var(--sans);letter-spacing:.02em}.logos .ac img{height:34px}
+main{min-width:0}
+/* responsive */
+:root{--z:.84}
+.app{zoom:var(--z)}
+aside{height:calc(100vh / var(--z));height:calc(100dvh / var(--z))}
+main{margin:0 auto;max-width:1320px}
+.tw{overflow-x:auto;border:.5px solid var(--ink);border-radius:6px;background:var(--card)}.tw table{border:0;border-radius:0;min-width:620px}
+img{max-width:100%}
+@media(min-width:1700px){:root{--z:.95}}
+@media(min-width:2000px){:root{--z:1.1}}
+@media(min-width:2400px){:root{--z:1.3}}
+@media(min-width:3000px){:root{--z:1.6}}
+@media(max-height:820px) and (min-width:901px){aside{padding:14px 12px}.brand{padding-bottom:8px}.brand b{font-size:30px}.grp{padding:9px 10px 3px}nav a{padding:5px 10px;font-size:13.5px}.foot{padding-top:10px}.foot span{display:none}}
+@media(max-width:1280px) and (min-width:901px){.app{grid-template-columns:216px minmax(0,1fr)}main{padding:28px 26px 80px}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:1fr 1fr;gap:22px}.calc,.tam,.clg{gap:20px}.dbody{padding-left:18px}.w2h{grid-template-columns:repeat(2,minmax(0,1fr))}.w2h div:last-child{grid-column:auto}.clh h3{font-size:25px}}
+@media(max-width:1080px) and (min-width:901px){.g3{grid-template-columns:repeat(2,minmax(0,1fr))}.hero,.clg,.calc,.tam,.line{grid-template-columns:1fr}.phone{max-width:420px}.solar{max-width:380px}.pp{grid-template-columns:repeat(2,minmax(0,1fr))}.step u{width:54px;height:54px;font-size:21px}.flow:before{top:27px}.flow i.dot{top:22px}}
+@media(max-width:900px){aside{height:auto}.app{zoom:1}.g4,.g3,.g2{grid-template-columns:1fr}.pp{grid-template-columns:1fr}main{padding:20px 16px 70px}.view>h1{font-size:34px}.hero h1{font-size:40px}.solar .ring span{font-size:10.5px;padding:3px 8px}}
+@media(min-width:600px) and (max-width:900px){.g4,.g3,.g2,.pp{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="app" id="app">
+<aside>
+  <div class="brand"><b>Bo</b><span>Founding<br>Marketing OS</span></div>
+  <div id="navs" style="display:contents"></div>
+  <div class="foot"><span>A proposal by Guga Marion. Not an official Bo page.</span></div>
+</aside>
+<main id="main"></main>
+</div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const store={get(k,d){try{const v=localStorage.getItem('bo-os:'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('bo-os:'+k,JSON.stringify(v))}catch(e){}}};
+const S={li:'LinkedIn, Brandon Turp',site:'getbo.com',as:'App Store',ph:'Product Hunt',bt:'brandonturp.com',carly:'Third-party review',lm:'link.me/turp',me:'My assumption',wf:'Public write-ups on Wispr Flow',my:'MyDose, my own numbers'};
+const lk=(t,u)=>`<a class="src" href="${u}" target="_blank" rel="noopener">${t}</a>`;
+const src=k=>`<span class="src">${S[k]||k}</span>`;
+const GROUPS=[['Overview',[['command','Command center'],['company','Company'],['brandon','Brandon Turp'],['dose','Guga Marion']]],['Strategy',[['role','The role'],['fits','Four Fits'],['loops','Growth loops'],['market','Market'],['brand','Branding']]],['Execution',[['engines','Five engines'],['plan','First 90 days']]]];
+
+/* ---------- data ---------- */
+const ENGINES=[
+['UGC','A library of real people winning their day, made weekly, not a campaign.','Recruit 20 users who already post. One brief, one format: "I texted Bo and…". Pay per approved video, bonus per install.','Installs per video, cost per install, share of videos that beat the account average.','Under 1 install per $3 after two cycles of 20 videos: change the format, then stop.'],
+['Creators & ambassadors','Turn the Ambassador Program already in the app into the main acquisition channel.','Three tiers: users (referral rewards), ambassadors (code + monthly challenge), creators (fee + revenue share). Start with 30 health, running and parenting creators under 100K.','Activated ambassadors per week, installs per ambassador, paid conversion by code.','A creator with under 50 installs in 30 days does not get a second cycle.'],
+['Brand partnerships','The logos on the site (WHOOP, Oura, Strava) are integrations. Make three of them co-marketing.','One joint challenge per month with a wearable, a food brand or a race. Bo brings the tracking and the feed, the partner brings the audience and the prize.','Partner-sourced installs, cost per joint campaign, shop revenue once Shop is live.','No second campaign with a partner that sends under 500 installs.'],
+['Social','@athlete proves the team can grow an account. Point that muscle at Bo.','Three series on the Bo accounts: "Morning brief" (daily), "Screen Time Score" (weekly share card), "Win the day" (user stories). Cross-post the best to @athlete with a Bo call to action.','Profile visits to installs, saves and shares per post, share-card posts per week.','A series under the account median for four weeks gets replaced.'],
+['Events','A health product needs people in the same room. Join the rooms that already exist before building new ones. Miami first.','Sponsor one Coffee & Chill style morning and one run club in Miami: 60 to 100 people, a check-in by text to Bo, the host as ambassador. Then Austin and NYC.','Attendees who text Bo on site, day-30 retention of attendees, content pieces per event.','Under 40% of attendees activating on site: fix the check-in before the next one.']];
+const W=[
+['20 real-user videos in one format, refreshed every two weeks','Creative volume is what every other channel runs on','Me, with 20 users who already post','TikTok, Reels, then the ad library','Brief in week 2, first batch by week 4','Hand-picked users, one brief, pay per approved video','About $3K per batch of 20'],
+['A creator community in three tiers, with codes','The cheapest trusted reach in health, and the loop is already in the app','Me, plus 10 creators to start, 30 by day 60','Instagram, TikTok, one group chat','Recruiting in week 2, first cycle live by week 5','200 hand-written DMs, weekly call, pay per video plus a share of results','About $6K per cycle of 10 creators'],
+['One joint challenge a month with an integration partner','Borrowed audiences from brands people already trust with their health','Me and Brandon, with the partner’s marketing lead','In the app, on both brands’ channels','First partner signed by day 45','Bo brings tracking and the feed, the partner brings audience and prize','Prize and content only, no media fee'],
+['Three series on the Bo accounts, amplified by @athlete','Daily presence turns one-time viewers into installs','Me, with a freelance editor','Instagram, TikTok, X, LinkedIn','Calendar live in week 3','Morning brief daily, Screen Time Score weekly, Win the day stories','About $1.5K a month for editing'],
+['Sponsor run clubs and coffee and cold plunge mornings, then host Bo’s own','Communities that already meet every week are the fastest way in','Me, club captains and hosts, one partner brand','Miami first, then Austin and NYC','First sponsored morning by day 50','Coffee on Bo, check-in by texting Bo, a club leaderboard in the app','About $3K per event, shared with the partner']];
+const TESTS=[
+['Creator pilot, 30 creators under 100K','Creators','Installs per creator ≥ 100 in 30 days'],
+['"I texted Bo and…" UGC format, 20 videos','UGC','≥ 1 install per $3'],
+['Screen Time Score share card, weekly push','Social','≥ 8% of weekly actives share'],
+['Duo plan as a referral: "bring your person"','Referral','≥ 25% of new paid from invites'],
+['@athlete → Bo call to action, 4 posts','Social','Install rate per 1,000 views vs. Bo account'],
+['Miami run club with a wearable partner','Events','≥ 40% activate on site'],
+['Joint 14-day challenge with one integration partner','Partnerships','≥ 500 partner installs'],
+['Onboarding: first win in under 2 minutes','Activation','Day-1 activation +10 points'],
+['Memory and cancel flow as a trust story','Retention','Fewer 1 and 2 star reviews'],
+['Three landing lines: health, time, screen','Message','Best line wins the hero']];
+const PLAN=[
+['Days 1 to 30','Listen and measure',['Five questions to everyone on the team; 20 customer interviews; every review and ticket read','Tracking: install → first text → connected app → day 7 → paid, by source','Lock the ICP with data: who retains best today','Launch the creator pilot and the UGC brief','Monday scoreboard live, shared with Brandon']],
+['Days 31 to 60','Run the engines',['Ambassador tiers live in the app, with codes','First brand partnership challenge','Bo social series shipping on a calendar','First Miami event','Weekly creative review: keep the top 20%, cut the rest']],
+['Days 61 to 90','Keep, fix or kill',['Written verdict on every experiment','First real CAC and payback by channel','Double the budget on the two best channels','Austin and NYC event playbook','Hiring plan only for what the numbers justify']]];
+const SB=['New installs','Activated (first text + 1 app connected)','Day-7 retention','New paying customers','Installs from creators and ambassadors','Share cards posted','Cost per paying customer','Paying customers, total'];
+/* ---------- views ---------- */
+const MS={
+cdc:['CDC NCHS, 2024','https://www.cdc.gov/nchs/products/databriefs/db555.htm','47.2%','Adults 18+ who met the federal guideline for aerobic activity','CDC, National Center for Health Statistics, Data Brief 555','2024 data, published 2026'],
+census:['US Census Bureau, 2024','https://www.census.gov/newsroom/press-releases/2024/population-estimates-international-migration.html','267M','US residents aged 18 or older (the release says “nearly 267 million”)','US Census Bureau, Vintage 2024 estimates','2024'],
+hints:['NIH HINTS, 2024','https://pmc.ncbi.nlm.nih.gov/articles/PMC12795147','41.1% · 108M','US adults who use a wearable to manage their health','Health Information National Trends Survey, analysed in European Heart Journal Digital Health','2024 data, published 2026'],
+eb:['Eurobarometer, 2022','https://europa.eu/eurobarometer/surveys/detail/2668','38%','People 15+ in the EU who exercise or play sport at least once a week','European Commission, Special Eurobarometer 525','2022'],
+eupop:['Eurostat population, 2024','https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table','384.3M · 333.3M','EU residents aged 15 or older, and aged 16 to 74, on 1 January 2024','Eurostat, table demo_pjan','2024'],
+euiot:['Eurostat, 2024','https://ec.europa.eu/eurostat/databrowser/view/isoc_iiot_use/default/table','29.9%','People 16 to 74 in the EU who used a connected wearable (watch, band and similar) in the last 3 months','Eurostat, table isoc_iiot_use','2024'],
+pns:['IBGE PNS, 2019','https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/29471-pns-2019-cai-o-consumo-de-tabaco-mas-aumenta-o-de-bebida-alcoolica.html','30.1% · 159.1M','Brazilian adults 18+ who reach the recommended level of free-time exercise, and the number of adults','IBGE, National Health Survey (PNS)','2019'],
+inegi:['INEGI, 2024','https://inegi.org.mx/contenidos/saladeprensa/boletines/2025/mopradef/mopradef2024.pdf','41.1%','Mexican adults 18+ who exercise in their free time. Covers 32 large cities only','INEGI, MOPRADEF survey','2024 data, published 2025'],
+conapo:['CONAPO, 2024','https://ru.crim.unam.mx/rest/bitstreams/75c42127-1dc0-4dc2-87a1-83240d1ad22a/retrieve','93.4M','Residents of Mexico aged 18 or older','CONAPO estimate, as cited in a UNAM paper','2024'],
+kantar:['Kantar IBOPE, 2021','https://www.mobiletime.com.br/noticias/01/12/2021/26-dos-internautas-do-brasil-usam-wearables-revela-kantar-ibope/','26%','Brazilian internet users who own a smartwatch (22%) or a band (4%). Sample of about 3,000','Kantar IBOPE Media, reported by Mobile Time','2021'],
+cetic:['Cetic.br, 2024','https://cetic.br/media/analises/tic_domicilios_2024_principais_resultados.pdf','159M','Internet users in Brazil','Cetic.br, TIC Domicílios','2024'],
+statmx:['Statista, 2022','https://www.elfinanciero.com.mx/empresas/2023/01/19/pandemia-impulsa-en-65-el-uso-de-relojes-inteligentes-en-mexico/','4.74M','People in Mexico with a smartwatch or band','Statista, reported by El Financiero','2022'],
+scus:['StatCounter US, Nov 2026','https://gs.statcounter.com/os-market-share/mobile/united-states-of-america','56.7%','iOS share of mobile web traffic, United States','StatCounter Global Stats','November 2026'],
+sceu:['StatCounter Europe, Nov 2026','https://gs.statcounter.com/os-market-share/mobile/europe','37.3%','iOS share of mobile web traffic, Europe','StatCounter Global Stats','November 2026'],
+scla:['StatCounter South America, Nov 2026','https://gs.statcounter.com/os-market-share/mobile/south-america','14.0%','iOS share of mobile web traffic, South America','StatCounter Global Stats','November 2026'],
+hfa:['HFA, 2024','https://www.healthandfitness.org/new-hfa-data-shows-how-77-million-us-fitness-facility-members-work-out','77M','Cross-check: gym and studio members in the US, age 6+','Health &amp; Fitness Association, US Consumer Report','2024 data, published 2025'],
+ea:['EuropeActive, 2025','https://www.europeactive.eu/blog/press-corner-4/strong-growth-in-members-and-revenues-for-european-health-fitness-market-in-2025-140','75.5M','Cross-check: gym members in Europe at the end of 2025 (71.4M a year earlier)','EuropeActive and Deloitte, European Health &amp; Fitness Market Report','2025 data, published 2026']};
+const ml=k=>lk(MS[k][0],MS[k][1]);
+const MK={
+us:{n:'United States',tam:126,sam:108,ios:.567,sc:'scus',
+ td:'Adults who do enough aerobic exercise to meet the federal guideline.',tm:'47.2% × 267M adults = 126M',ts:['cdc','census'],
+ sd:'Adults who use a wearable to manage their health.',sm:'41.1% of adults. Published as about 108M',ss:['hints']},
+eu:{n:'Europe (EU)',tam:146,sam:99.7,ios:.373,sc:'sceu',
+ td:'People 15 and older who exercise or play sport at least once a week. EU only: no UK, Norway or Switzerland.',tm:'38% × 384.3M people aged 15+ = 146M',ts:['eb','eupop'],
+ sd:'People 16 to 74 who used a connected wearable in the last 3 months.',sm:'29.9% × 333.3M people aged 16 to 74 = 99.7M',ss:['euiot','eupop']},
+la:{n:'Latin America',tam:86.3,sam:46,ios:.14,sc:'scla',est:1,
+ td:'Brazil and Mexico only. Adults who exercise in their free time. A figure for the whole region: not found.',tm:'Brazil 30.1% × 159.1M = 47.9M. Mexico 41.1% × 93.4M = 38.4M',ts:['pns','inegi','conapo'],
+ sd:'Brazil and Mexico only. People with a smartwatch or band. Old and thin data, so read it as a rough guide.',sm:'Brazil 26% × 159M internet users = 41.3M. Mexico 4.7M',ss:['kantar','cetic','statmx']}};
+MK.all={n:'All three',tam:MK.us.tam+MK.eu.tam+MK.la.tam,sam:MK.us.sam+MK.eu.sam+MK.la.sam,est:1,
+ td:'Sum of the three regions. Each region uses its own best survey, so the definitions are close but not identical.',tm:'126M + 146M + 86.3M = 358M',ts:[],
+ sd:'Sum of the three regions.',sm:'108M + 99.7M + 46M = 254M',ss:[]};
+MK.all.iosn=['us','eu','la'].reduce((s,k)=>s+MK[k].sam*MK[k].ios,0);
+const ppl=n=>n>=100?Math.round(n)+'M':n>=1?(+n.toFixed(1))+'M':Math.round(n*1000)+'K';
+const est='<span class="tag a">estimate</span>';
+const PM=[
+['Bo',86,86,'bo','AI assistant in iMessage plus an iOS app. Reads your wearables. Adding a feed, a shop, communities and quests.','Top right. It texts first, and it wants the whole day.','',''],
+['WHOOP',56,43,'','Wearable band on a subscription. WHOOP Coach answers questions about your data inside the app.','Deep on recovery and training. Sends nudges, but lives in its app.','Raised $575M at a $10.1B valuation in March 2026.',['WHOOP press release','https://www.whoop.com/ae/en/press-center/whoop-announces-series-g-funding/']],
+['Oura',41,26,'','Smart ring for sleep and readiness. Oura Advisor is its AI chat, inside the app.','Sleep first. You open the app to see your scores.','Over 5.5M rings sold. Valued at about $11B in October 2025.',['TechCrunch','https://techcrunch.com/2025/10/14/smart-ring-maker-oura-raises-900m-from-fidelity']],
+['Garmin Connect',32,17,'','The app behind Garmin watches. Training load, health stats, badges.','Built for training. You go to it.','Connect+ paid tier costs $6.99 a month. Launched March 2025.',['DC Rainmaker','https://dcrainmaker.com/2025/03/garmin-connect-plus-subscription-walkthrough.html']],
+['Google Health',64,34,'','The Fitbit app became Google Health in May 2026. It has a Gemini health coach.','Broad health app with a coach, still an app you open.','Premium with the coach costs $9.99 a month.',['Google blog','https://blog.google/products-and-platforms/products/google-health/google-health-app/']],
+['Apple Health + Fitness+',53,3,'','The health data hub on every iPhone, plus paid workout videos.','Holds the most data. Does the least talking.','Fitness+ costs $9.99 a month.',['apple.com','https://www.apple.com/apple-fitness-plus/']],
+['Strava',80,10,'fl','Social network for runs and rides. Feed, clubs, segments, challenges.','Tracking plus social, so it covers a lot. All of it inside the app.','More than 250M registered users and a $3.2B valuation, December 2026.',['Endurance.biz','https://endurance.biz/2026/industry-news/strava-reaches-250m-users-and-us3-2-billion-valuation/']],
+['MyFitnessPal',17,9,'','Food and calorie log.','One job: what you eat.','Says it has over 270M members (February 2025).',['Company press release','https://insider.fitt.co/press-release/myfitnesspal-aquires-intent-revolutionizing-personalized-meal-planning/']],
+['Noom',24,32,'','Weight-loss program with daily lessons and coaching messages.','One goal, with more nudging than a tracker.','',''],
+['Bevel',66,25,'','App that pulls your wearable data into one place and adds an AI companion.','Same idea of one home for health data. Lives in an app.','Raised a $10M Series A led by General Catalyst in October 2025. Says it has 100K daily users.',['TechCrunch','https://techcrunch.com/2025/10/30/bevel-raises-10m-series-a-from-general-catalyst-for-its-ai-health-companion']],
+['ChatGPT Health',33,48,'ai','A health space inside ChatGPT. Connects Apple Health and medical records. You ask, it answers.','Knows a lot, reaches the most people. You still start the chat.','OpenAI says over 230M people ask it health questions every week (January 2026).',['OpenAI','https://openai.com/index/introducing-chatgpt-health/']],
+['Meta AI in WhatsApp',12,72,'ai','General assistant inside the chat apps people already use. No health data.','Lives in messaging. Knows nothing about your body.','About 1B monthly users across Meta’s apps (May 2025).',['TechCrunch','https://techcrunch.com/2025/05/29/meta-ai-now-has-1b-monthly-active-users/']],
+['Poke',24,92,'ai','General AI assistant that lives in iMessage. Email, calendar, reminders. It texts you first.','Same channel and habit as Bo. Not about health.','Raised a $15M seed at a $100M valuation in September 2025.',['TechStartups','https://techstartups.com/2025/09/08/poke-com-launches-imessage-ai-assistant-with-15m-seed-funding-at-100m-valuation-now-used-by-6000-vc-insiders/']],
+['ShopMy',6,24,'shop','Creators build shops of products they use and earn commission.','Shopping only. Health and fitness is one of its categories.','Raised $70M at a $1.5B valuation in October 2025.',['ShopMy blog','https://shopmy.us/blog/post/valuation-announcement']],
+['LTK',6,13,'shop','Creator shopping app. Follow a creator, buy what they post.','Shopping only.','Says it has 44M+ monthly users and drives over $6B in sales a year (2026).',['Company press release','https://secure.businesswire.com/news/home/20260901107046/en/LTK-Names-the-Creators-and-Brands-Shaping-Culture-and-Commerce-in-the-2026-LTK-Awards']]];
+const V={
+command:()=>`<section class="hero"><div><div class="eyebrow" style="color:#d6fff1">Founding Marketing OS · a proposal for Bo</div><h1>Bo’s growth operating system</h1><p>One place to run growth: what I learned about Bo, the five engines Brandon asked for, the experiments, and the numbers we’d look at every Monday.</p><div class="pills">${['Growth marketing','Analytics','Experiments','A/B tests','Branding','Copy'].map((x,i)=>`<span style="animation-delay:${i*90+300}ms"><i></i>${x}</span>`).join('')}</div><a class="btn" href="#engines">See the five engines</a> <a class="btn g" href="#plan">First 90 days</a></div><div class="phone" id="phone"><small>Bo · iMessage</small></div></section>
+<div class="grid g4" style="margin-top:14px">${[['800','+','paying customers in the first 30 days','li'],['350','K','under $350K spent to date, self-funded','li',1],['5','','people on the team','li'],['476','K','@athlete on Instagram, from 170K in under 3 months','li']].map(([n,u,l,s,d])=>`<div class="card stat"><b>${d?'&lt;$':''}<span data-n="${n}">0</span>${u}</b><span>${l}</span>${src(s)}</div>`).join('')}</div>
+<h2>The thesis, in <em>three lines</em></h2>
+<div class="grid g3">${[['The loop is already in the product.','Ambassador Program, referral rewards, share cards, a Social tab. They are features today. I’d make them a system with a number.'],['Distribution is already in the house.','@athlete reaches 30M+ impressions a month. Bo is the product that audience can use every day.'],['Marketing here is five things.','UGC, creators, brand partnerships, social and events. One generalist, one scoreboard, a kill rule on every test.']].map(([h,p])=>`<div class="card"><h3>${h}</h3><p>${p}</p></div>`).join('')}</div>
+<div class="note">Everything tagged <span class="tag a">assumption</span> is mine and gets replaced by Bo’s real numbers in week one. Everything else has its source next to it.</div>`,
+
+company:()=>`<div class="eyebrow">Company</div><h1>What I learned about <em>Bo</em></h1><p class="lede">Public information only, each line with where it came from. The open questions at the end are what I’d ask in week one.</p>
+<table><thead><tr><th>Topic</th><th>What’s public</th><th>Source</th></tr></thead><tbody>${[
+['Company','Bo Labs, Inc., Miami. Founder & CEO Brandon Turp.','bt'],
+['Product','Text-first assistant (iMessage, SMS) plus an app: health tracking, morning brief, calendar and email, ordering, Screen Time Score. “The app for healthy people.”','site'],
+['Where it’s going','An all-in-one health and wellness platform: tracking, social feed, shopping and communities, powered by AI. Apple Health and Strava, meets X and TikTok, meets ShopMy and LTK.','li'],
+['Traction','800+ paying customers in the first 30 days live. Later: “1000’s of customers”. A third-party review cites the company saying 30K+ people helped and 10M+ messages.','li'],
+['Capital','No outside round found. Brandon says he funds Bo personally, with under $350K spent to date.','li'],
+['Team','Five people in September, three of them engineers. LinkedIn now shows AI, software and product engineers plus an advisor. Engineering roles are posted as US remote. Hiring a first full-time marketer.','li'],
+['App Store','“Bo: Health, Social, Shop”. 4.1 stars, 66 ratings. iOS 18+, also on Mac.','as'],
+['Launch','iOS 1.0 on May 14, 2026. Product Hunt in July 2026, #8 of the day.','ph'],
+['Pricing','Free to start, paid subscription shown at signup, a Duo plan. No public price page.','carly'],
+['Recognition','Brandon says Bo Labs was featured in an a16z report on the agent economy, next to OpenAI and Meta. A Times Square billboard in September.','li'],
+['Next','Brandon’s words in December: connected, social and gamified, coming soon. In November he said Bo will be the first to do what it is about to do.','li']].map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${src(r[2])}</td></tr>`).join('')}</tbody></table>
+<h2>The story so far, <em>in Brandon’s posts</em></h2><p class="lede" style="margin-bottom:14px">Read from his LinkedIn on December 15, 2026. Months are approximate, LinkedIn only shows “3 months ago”.</p>
+<div class="story">${[['May 2026', 'Announces Bo AI', 'Three months of building, a private beta with 100 users for about 45 days. Framed as AI plus consumer health, a product his 65-year-old mom can use. Hiring growth for UGC, paid and lifecycle.'], ['Aug 2026', 'Public launch in iMessage', 'The pitch: about 6.8 billion people have never used AI because it is buried in apps, sounds like AI and is not connected to what they use. A week in New York meeting partners, investors and users.'], ['Sep 2026', '800+ paying customers in 30 days', 'Third engineer joins. A Times Square billboard. “1000’s of customers and a team of 5.” On rivals with nine-figure funding: that will be us soon.'], ['Oct 2026', '@athlete handle acquired', 'Plus athlete.org and athlete.tv. Instagram from 170K to 476K in under three months. An AI product engineer role for “soon to be hundreds of thousands of users”.'], ['Nov 2026', 'a16z agent economy report', 'Under $350K spent to date. The goal from day one: get to green as efficiently as possible and swing for the fences.'], ['Dec 2026', '“THE app for healthy people”', 'Connected, social and gamified, coming soon. Then the post for the first full-time marketing hire.']].map(([d,t,x],i)=>`<div class="card" style="animation-delay:${i*70}ms"><small>${d}</small><h3>${t}</h3><p>${x}</p></div>`).join('')}</div>
+<div class="grid g3" style="margin-top:14px">${[['The positioning moved three times','AI plus consumer health in May. An AI personal assistant in iMessage in August. The app for healthy people, an all-in-one platform, in December. Marketing has to make that last one stick.'],['A raise looks likely','He met investors in New York in August and wrote “that will be us soon” about nine-figure rounds. Nothing announced. Growth numbers are what a round would need.'],['Scale is the stated ambition','Hundreds of millions of people, a global brand and not just a software product, an Apple and Nike level product for athletes and the health conscious.']].map(([a,b])=>`<div class="card"><h3>${a}</h3><p>${b}</p></div>`).join('')}</div>
+<div class="note">The six dated cards are what he wrote. The three cards under them are my reading, and “a raise looks likely” is a guess, not a fact.</div>
+<h2>What Bo may be making today <span class="tag a">assumption</span></h2>
+<div class="card calc"><div id="rev"></div><div class="out" id="revout"></div></div>
+<div class="note">Bo does not publish its price or its number of paying customers today. What is public: 800+ paying customers in the first 30 days, then “1000’s of customers”, and a paid plan called Bo Pro with a Duo option, priced at checkout. These are placeholders to be replaced with the real numbers.</div>
+<div class="grid g2" style="margin-top:14px"><div class="card"><h3>Shipping pace</h3><div class="tl" style="margin-top:12px">${[['1.0 · May 14','First iOS release'],['1.2 to 1.3 · May to June','Share stats to Instagram Stories'],['1.4 · July 23','Ambassador Program applications open'],['1.5 · Sept 24','Referral rewards: earnings and balance'],['1.6 · Nov 19','Sign in with Apple, Google or email'],['1.7 · Dec 2','Quests, Social and Shop announced'],['1.8 · Dec 11','Habits, friends and the Social tab']].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('')}</div>${src('as')}</div>
+<div class="card"><h3>What users say</h3><ul><li><b>Love:</b> it lives in texts, nothing new to learn. “I can just send a text.”</li><li><b>Love:</b> alerts when a specific sender emails.</li><li><b>Pain:</b> memory. Forgetting schedules and reminders.</li><li><b>Pain:</b> cancelling a subscription. The team replied that a cancel button was added.</li></ul>${src('as')}<h3 style="margin-top:20px">Questions for week one</h3><ul><li>Who retains best: parents, athletes, students or older users?</li><li>Where did the first 800 paying customers come from?</li><li>What is the price, and how many are on Duo?</li><li>Day-7 and day-30 retention, free to paid rate.</li><li>What is the thing Bo is “about to do” first?</li><li>Is a round planned, and what number unlocks it?</li></ul></div></div>`,
+
+brandon:()=>`<div class="eyebrow">Founder</div><h1>Brandon is the <em>first channel</em></h1><p class="lede">A founder who came from go-to-market and already runs a media brand. That changes what the first marketer should do.</p>
+<div class="grid g2"><div class="card"><h3>The path</h3><div class="tl" style="margin-top:12px">${[['Washington Wizards · 2016 to 2020', 'Player development assistant. On-court skills training under Scott Brooks, in the John Wall and Bradley Beal years'], ['Georgetown', 'Master’s in Sports Management'], ['BitcoinHub · 2019 to 2021', 'Co-founder'], ['Oracle · 2020 to 2021', 'Enterprise sales'], ['QuickNode (YC W21) · 2022 to 2025', 'Founding go-to-market. Series B of $60M at an $800M valuation'], ['Introduction.com · 2022 to 2025', 'Founder. Founder and investor dinners, one in Miami with J.P. Morgan and Cooley'], ['Gemini · 2025', 'Growth consultant'], ['Turp Capital · since Oct 2024', 'Pre-seed and seed in crypto and AI, plus go-to-market advice. Backed Munify (YC S25)'], ['Bo · since Feb 2026', 'Founder & CEO. “The app for healthy people”'], ['ATHLETE · since May 2026', 'Owner. “The home of sports, business, and culture”, on every platform plus a weekly newsletter']].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('')}</div>${src('bt')} ${src('ph')}</div>
+<div><div class="grid g2">${[['525.4K','@athlete total followers across platforms','li'],['48.9K','followers on LinkedIn','li'],['476K','@athlete on Instagram','li'],['30M+','@athlete impressions a month','li']].map(([n,l,s])=>`<div class="card stat"><b style="font-size:34px">${n}</b><span>${l}</span>${src(s)}</div>`).join('')}</div>
+<div class="card" style="margin-top:14px"><h3>What that means for this hire</h3><ul><li>He was the first GTM hire once. He knows what good looks like, and how alone it is.</li><li>He wants a builder next to him, not a strategist above the work.</li><li>His voice is an asset: founder story, health setback, NBA. I’d write with him, 20 minutes a week.</li><li>@athlete is a second company. The plan protects it as media and uses it as an amplifier.</li></ul></div></div></div>
+<h2>In his <em>own words</em></h2><p class="lede" style="margin-bottom:14px">What he keeps repeating on LinkedIn, and what I take from it.</p>
+<div class="grid g3">${[['All in','He says he put a significant amount of his own money in, dropped all other income and did “a full shove”.','Match the commitment. Talk about what I’d own, not what I’d need.'],['Calm under pressure','When things go wrong he describes feeling “calm in the cockpit”.','Bring problems with a fix attached. No drama.'],['Get to green','Efficiency first, then swing for the fences. Under $350K spent.','Lead with organic and creators. Show cost per result for everything.'],['Built for his mom','He wants a product his 65-year-old mom can use, for hundreds of millions of people.','Plain words in every ad. Test copy on people outside tech.'],['A global brand','The vision is a global brand, not just a software product. Bo hats for anyone who comments.','Brand and merchandise are part of growth here, not decoration.'],['“Higher.”','How he signs posts, with “BT”. He ends with “Let’s rock” and “Just keep going”.','Short, direct, positive. Mirror the energy, keep my own voice.']].map(([a,b,c])=>`<div class="card"><h3>${a}</h3><p>${b}</p><p style="margin-top:12px;padding-top:10px;border-top:.5px solid var(--line);color:var(--ink)"><b>What I take from it:</b> ${c}</p></div>`).join('')}</div>${src('li')}`,
+
+role:()=>`<div class="eyebrow">The role</div><h1>What you asked for, <em>what I bring</em></h1><p class="lede">From Brandon’s post: a marketing generalist working alongside him, hungry, extremely fast, who cares about making the world healthier. Based in Miami, Austin or NYC.</p>
+<table><thead><tr><th>You asked for</th><th>What I’ve done</th><th>What I’d do at Bo first</th></tr></thead><tbody>${[
+['UGC','Built MyDose’s content with real users and experts, no agency.','One brief, 20 videos, paid per approved video.'],
+['Influencer and creator programs','MyDose became the most-downloaded health & fitness app on Apple’s App Store through creator collaborations and referrals. 120K+ organic downloads, no paid spend.','Turn the Ambassador Program into three tiers with codes and a monthly challenge.'],
+['Brand partnerships','Acquisition and CRO for New Balance, The North Face, Sephora and Kipling at Deploy UX.','One joint challenge a month with an integration partner.'],
+['Social media','WORC, from zero to almost 1M candidates, as CMO and employee #5.','Three series on the Bo accounts, amplified by @athlete.'],
+['Events','Two TED talks. ISPO Munich, Arnold Conference, GITEX Dubai.','A monthly Bo morning in Miami with a partner brand.'],
+['Hungry, moves fast','Founder for three years. I write, design, edit and ship myself, with AI.','This OS was built in a day.'],
+['Cares about health','I started a health company. The idea came on a sabbatical, in Norway.','—'],
+['Miami, Austin or NYC','Based in Orlando, Florida.','Miami.']].map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('')}</tbody></table>`,
+
+culture:()=>`<div class="eyebrow">Culture</div><h1>How Bo <em>works</em>, from outside</h1><p class="lede">Read from what the team says and ships in public. Each trait has the evidence next to it, and what it asks of the first marketer.</p>
+<div class="grid g2">${[
+['Speed is the culture','Eight iOS releases between May and December. The post asks for someone willing to move extremely fast.','as','Ship weekly. A test that takes a month to launch is the wrong test.'],
+['Lean on purpose','Under $350K spent to date, self-funded, a team of five. Brandon describes going “band for band” against companies with nine-figure funding.','li','Every dollar needs a number behind it. Organic and creators before paid.'],
+['Mission first: make the world healthier','The post asks for someone passionate about that mission. The launch story is personal: Brandon built Bo after his own health broke down.','ph','The marketing has to be true. Real users, real days, no fake wellness.'],
+['For everyday people','“Our mission is to build AI products that help everyday people.” Parents, students, athletes, a 72-year-old.','ph','Plain language. No AI jargon in any ad.'],
+['Hunger over résumé','The post says prior experience doesn’t matter. He wants someone hungry, who will be pushed and have fun.','li','Show work, not titles. Do the job before getting the job.'],
+['Founder in the work','Brandon recruits on LinkedIn himself, answers on Product Hunt, and the team replies to App Store reviews.','as','Work next to him, short loops, no layers.'],
+['Listens and fixes in public','A user complained about cancelling. The reply: a simple cancel button was added. Same with memory.','as','Feedback is content. Turn fixes into trust stories.'],
+['All in, no plan B','Brandon says he funds Bo himself, gave up his other income and compares it, at 1/100th the size, to Elon Musk putting his PayPal money into SpaceX and Tesla.','li','Act like an owner. Decide as if it were my money.'],
+['Hard and fun, both','The engineering post: it won’t be easy, but it will be fun. The marketing post: be ready to be pushed and have a lot of fun.','li','High pace with good humor. Celebrate small wins in public.'],
+['Open door to the community','He thanked the Bo community in December and asked people to message him any time with support, feedback and requests.','li','Community is everyone’s job. Answer people fast, by name.'],
+['Global brand, not just software','Apple and Nike are the references he names. Bo hats, a Times Square billboard, the @athlete handle.','li','Taste matters. Every post has to look like a brand people want to wear.'],
+['Privacy as a promise','“Your data stays yours.” Encrypted by default, never sold, never used to train public models.','site','Never trade trust for growth. No dark patterns in funnels.']].map(([h,e,s,m])=>`<div class="card"><h3>${h}</h3><p>${e}</p>${src(s)}<p style="margin-top:12px;padding-top:10px;border-top:.5px solid var(--line);color:var(--ink)"><b>What it asks of me:</b> ${m}</p></div>`).join('')}</div>
+<div class="note">This is a reading of public signals, not an inside view. The first week is for checking it against how the team actually works.</div>`,
+
+brand:()=>`<div class="eyebrow">Branding</div><h1>How Bo <em>looks and sounds</em></h1><p class="lede">Taken from getbo.com as it is today, so anything I make on day one already looks like Bo.</p>
+<div class="card" style="background:linear-gradient(180deg,var(--mint),var(--deep));color:#fff;border:0"><span class="tag">Unique value proposition · my wording <span style="opacity:.7">(assumption)</span></span><h3 style="font-size:clamp(26px,3.4vw,40px);margin-top:12px;font-style:italic;line-height:1.1">The only health app you don’t have to open. Text Bo, and your day, your health and your errands are handled.</h3></div>
+<div class="grid g3" style="margin-top:14px">${[['For whom','Healthy people with full lives: people who train, busy parents, students, older adults.'],['Against what','50+ apps, each one asking for attention. Bo asks for one text.'],['Proof','Works with the apps people already use: Apple Health, Oura, WHOOP, Strava, Gmail, Calendar.']].map(([h,p])=>`<div class="card"><h3>${h}</h3><p>${p}</p></div>`).join('')}</div>
+<h2>Three creative lines, <em>ready to post</em></h2><p class="lede" style="margin-bottom:0">I looked at the ten posts on @boappofficial and at the site. These are three lines I’d run from week one, built with Bo’s own photos, quotes and integrations.</p>
+<div class="clh"><h3>1 · <em>Real people</em></h3><p>Social proof. One face, one sentence, in their words. The site already has the reviews; they are not on social yet.</p><small>Testimonials · carousel, static, paid ad</small></div>
+<div class="pp"><div class="po"><img class="bg" src="img/review-claire.jpg" alt=""><div class="sh"></div><div class="in"><span class="wm">Bo</span><div style="margin-top:auto"><p class="qt" style="font-size:6.2cqw">“Now Bo is basically my virtual nanny that helps me run the household.”</p><div class="who">Claire Robinson · Mom of 2</div></div></div></div>
+<div class="po paper"><img class="half" src="img/review-brian.jpg" alt=""><div class="in" style="top:58%;justify-content:center"><p class="qt" style="font-size:5.6cqw">“Bo helps me stay on top of deadlines so I can focus on what’s in front of me.”</p><div class="who" style="color:var(--deep)">Brian Tira · Student Athlete</div></div></div>
+<div class="po"><img class="bg" src="img/review-linda.jpg" alt=""><div class="sh"></div><div class="in"><span class="wm">Bo</span><div style="margin-top:auto"><div class="bb me" style="margin:0 0 4cqw auto;width:max-content">Remind me: doctor, Tuesday 10am</div><p class="qt" style="font-size:6.2cqw">“My favorite thing about Bo is that I can just send a text.”</p><div class="who">Linda Rivera · Age 72</div></div></div></div></div>
+<div class="clh"><h3>2 · <em>Life, by text</em></h3><p>One moment of real life, one text that handled it. Travel, family, training. The headline sells the feeling, the bubbles show the product.</p><small>Use cases · reel, static, story</small></div>
+<div class="pp"><div class="po"><img class="bg" src="img/tab-trip-overlay.jpg" alt=""><div class="sh t"></div><div class="in"><h4>Pack a bag. <em>Bo booked the rest.</em></h4><div class="st"><div class="bb me">LA this weekend?</div><div class="bb bo">Booked ✈️ Friday 7:10am, back Sunday night. It’s on your calendar.</div></div></div></div>
+<div class="po"><img class="bg" src="img/marathon.jpg" alt=""><div class="sh t"></div><div class="in"><h4>Marathon ready, <em>one day at a time.</em></h4><div class="st"><div class="bb bo">It’s 6am. 8 miles today, easy pace.</div><div class="bb me">going ✅</div><div class="bb bo">8.1 miles. Best week so far 🔥</div></div></div></div>
+<div class="po"><img class="bg" src="img/kids.jpg" alt=""><div class="sh t"></div><div class="in"><h4>Little hands, <em>big ambitions.</em></h4><div class="st"><div class="bb me">Move soccer to 5 and order dinner</div><div class="bb bo">Done and done 🍝 Arrives at 6:40.</div></div></div></div></div>
+<div class="clh"><h3>3 · <em>All your apps, one text</em></h3><p>The integrations are the proof that Bo works with the life people already have. Each post pairs Bo with tools they trust.</p><small>Integrations · static, carousel, partner co-post</small></div>
+<div class="pp"><div class="po paper"><div class="in"><h4>All your apps, <em style="color:var(--deep)">one text.</em></h4><div class="orb"><div class="r"><img src="img/apps/oura.png" alt="" style="left:100.0%;top:50.0%"><img src="img/apps/strava.png" alt="" style="left:75.0%;top:93.3%"><img src="img/apps/whoop.png" alt="" style="left:25.0%;top:93.3%"><img src="img/apps/apple-health.png" alt="" style="left:0.0%;top:50.0%"><img src="img/apps/gmail.png" alt="" style="left:25.0%;top:6.7%"><img src="img/apps/google-calendar.png" alt="" style="left:75.0%;top:6.7%"></div><div class="c">Bo</div></div><div style="font:500 3.6cqw var(--sans);color:var(--mut)">Oura · Strava · WHOOP · Apple Health · Gmail · Calendar</div></div></div>
+<div class="po mint"><img class="cut" src="img/hero-woman.webp" alt=""><div class="in"><span class="wm">Bo</span><h4 style="margin-top:6cqw;font-size:15cqw;font-style:italic;font-weight:400">Win<br>The Day</h4><div style="margin-top:auto"><div class="ics"><img src="img/apps/oura.png" alt=""><img src="img/apps/strava.png" alt=""><img src="img/apps/apple-health.png" alt=""><img src="img/apps/whoop.png" alt=""></div><div style="font:600 3.6cqw var(--sans);margin-top:3cqw">Your health, finally in one place.</div></div></div></div>
+<div class="po"><img class="bg" src="img/bento-on-track.jpg" alt=""><div class="sh t"></div><div class="in"><h4>Your morning brief, <em>before the first mile.</em></h4><div class="brief" style="margin-top:auto"><div><img src="img/apps/oura.png" alt="">Sleep score<b>84</b></div><div><img src="img/apps/strava.png" alt="">Yesterday’s ride<b>22 mi</b></div><div><img src="img/apps/google-calendar.png" alt="">Today<b>3 meetings</b></div><div><img src="img/apps/weather.png" alt="">Miami<b>72°</b></div></div></div></div></div>
+<h2>Phrases Bo already owns</h2><div class="grid g3">${['Win The Day','A better life, only one text away.','The app for healthy people','Less screen, more life.','Just say it, Bo gets it done.','Your data stays yours.','Morning brief, right in time for your coffee.','Slow down, on purpose.','Marathon ready, one day at a time.'].map(l=>`<div class="card"><p style="font:400 22px/1.2 var(--serif);font-style:italic;color:var(--ink);margin:0">${l}</p></div>`).join('')}</div><p>${src('site')}</p>
+<h2>How it speaks</h2><table><thead><tr><th>Trait</th><th>On the site</th><th>Do</th><th>Don’t</th></tr></thead><tbody>${[
+['Warm','“Good morning, Alex! Happy Friday ☀”','Talk like a friend who has your back','Sound like a productivity tool'],
+['Short','Headlines of three to six words','One idea per line','Stack features in a sentence'],
+['Calm','“Slow down, on purpose.”','Promise time back','Hype, urgency, all caps'],
+['Human first','A mom of two, a student athlete, a 72-year-old','Show a person and their day','Lead with “AI”'],
+['Plain','“I can just send a text.”','Words a grandparent would use','Agents, LLMs, stacks'],
+['One italic','One or two words in italic per headline','Use it for the feeling','Italicize whole sentences']].map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('')}</tbody></table>
+<h2>Visual system</h2><div class="grid g4">${[['#f7f6f3','Paper','Page background'],['#282828','Graphite','Text, footer, borders'],['#20c997','Mint','Hero, positive'],['#147b5d','Mint deep','Hero gradient end'],['#b772ea','Brand purple','Icons, glow'],['#0078ff','iMessage blue','The user’s bubble'],['#e9e9eb','iMessage grey','Bo’s bubble'],['#ffffff','White','Cards, phone']].map(([c,n,u])=>`<div class="card"><div class="sw" style="background:${c}"></div><b>${n}</b><span style="display:block;font-size:12.5px;color:var(--mut)">${c} · ${u}</span></div>`).join('')}</div>
+<div class="grid g3" style="margin-top:14px"><div class="card"><span class="tag">Display</span><p style="font:300 44px/1 var(--serif);color:var(--ink);margin:12px 0 6px">Win <em>The Day</em></p><p>A light serif with an italic, used large. The site uses a custom face; this OS uses Newsreader as the stand-in.</p></div><div class="card"><span class="tag">Body</span><p style="font:500 26px/1.1 var(--sans);color:var(--ink);margin:12px 0 6px">DM Sans</p><p>Friendly, round, quiet. Used for everything that isn’t a headline.</p></div><div class="card"><span class="tag">Signature</span><div style="margin:12px 0 6px;display:flex;flex-direction:column;gap:5px"><div class="bub bo">Morning! Here’s your brief ☀</div><div class="bub me">Move my 3pm.</div></div><p>The message bubble is the logo in motion. Thin black lines, small radius, real photos of real people.</p></div></div>
+<div class="note">Colors and fonts were read from the site’s own stylesheet. Photos, review quotes and app icons come from getbo.com. The value proposition, the layouts, the headlines I added and the example messages are my proposals.</div>`,
+
+athlete:()=>`<div class="eyebrow">@athlete inbound</div><h1>You already own the <em>top of the funnel</em></h1><p class="lede">@athlete reaches people who follow sport every day. Most of them want to live healthier. That makes it Bo’s inbound engine: an owned channel where Bo controls the story and pays nothing for the reach.</p>
+<div class="card"><div class="flow"><i class="dot"></i><i class="dot"></i><i class="dot"></i>${[['🏅','Story','Athletes, training, recovery, daily habits'],['👀','Reach','476K followers, 30M+ impressions a month'],['💬','Capture','“Text ATHLETE to Bo” for the plan in the post'],['📲','Activate','First brief, first app connected, first win'],['🔁','Share','Score card back to Stories, tagged']].map(([i,b,s])=>`<div class="step"><u>${i}</u><b>${b}</b><span>${s}</span></div>`).join('')}</div></div>
+<div class="grid g3" style="margin-top:14px">${[
+['Inbound, not ads','Every @athlete post can carry one useful thing Bo delivers by text: the training plan, the recovery routine, the meal. The reader asks for it. That is a lead with intent.'],
+['Control the narrative','Owned media means Bo decides the frame: health as something athletes do daily, and Bo as the tool behind it. No algorithm tax, no CPM.'],
+['A warm audience','People who follow athletes already track something: runs, sleep, steps. They are the closest audience to Bo’s first users.']].map(([h,p])=>`<div class="card"><h3>${h}</h3><p>${p}</p></div>`).join('')}</div>
+<h2>Five plays to turn reach into users <span class="tag a">assumption</span></h2>
+<table><thead><tr><th>Play</th><th>How it works</th><th>What we measure</th></tr></thead><tbody>${[
+['Text-to-get','Post ends with “Text ATHLETE to Bo to get this plan.” Bo sends it and starts onboarding.','Texts per 1,000 views, activation rate'],
+['Train like…','A weekly series: one athlete’s routine, delivered by Bo as a 7-day plan.','Plan starts, day-7 retention'],
+['The @athlete challenge','A 14-day challenge inside Bo, with a leaderboard in the Social tab.','Joins, completions, invites sent'],
+['Athletes as ambassadors','Athletes who work with @athlete become the first Bo creators, with a code.','Installs and paid by code'],
+['Brand deals, bundled','A brand buys @athlete reach and a Bo challenge together.','Revenue per deal, partner installs']].map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('')}</tbody></table>
+<div class="grid g2" style="margin-top:14px"><div class="card"><h3>Guardrails</h3><ul><li>@athlete stays a media brand first. One Bo call to action in every five posts, at most.</li><li>The offer must be useful on its own. No “download our app” posts.</li><li>Compare install rate per 1,000 views against the Bo accounts before scaling.</li></ul></div><div class="card"><h3>What I need to find out</h3><ul><li>Who follows @athlete: age, country, share in the US.</li><li>Which sports and formats drive the reach.</li><li>How much of the audience already uses a wearable or a fitness app.</li><li>What brand deals are already signed.</li></ul></div></div>`,
+
+fits:()=>`<div class="eyebrow">Four Fits</div><h1>Does it <em>fit</em> four ways?</h1><p class="lede">Product-market fit is not enough. To grow big, four things have to fit each other: the market, the product, the channel and the model.</p>
+<div class="card clg"><div class="fd"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="#147b5d" stroke-width=".6" stroke-dasharray="1.6 1.6"><animateTransform attributeName="transform" type="rotate" from="0 50 50" to="360 50 50" dur="60s" repeatCount="indefinite"/></circle></svg><div class="fn" style="left:50.0%;top:10.0%">Market</div><div class="fn" style="left:90.0%;top:50.0%">Product</div><div class="fn" style="left:50.0%;top:90.0%">Channel</div><div class="fn" style="left:10.0%;top:50.0%">Model</div><div class="ff" style="left:80.4%;top:19.6%;animation-delay:0.5s"><b>Market ↔ Product</b><span>●●●●<i>●</i></span></div><div class="ff" style="left:80.4%;top:80.4%;animation-delay:0.6799999999999999s"><b>Product ↔ Channel</b><span>●●●●<i>●</i></span></div><div class="ff" style="left:19.6%;top:80.4%;animation-delay:0.86s"><b>Channel ↔ Model</b><span>●●●<i>●●</i></span></div><div class="ff" style="left:19.6%;top:19.6%;animation-delay:1.04s"><b>Model ↔ Market</b><span>●●●<i>●●</i></span></div><div class="fc">Four<br><em>Fits</em></div></div><div><div class="eyebrow">Where it comes from</div><h3 style="font-size:28px">Brian Balfour’s <em style="color:var(--deep)">Four Fits</em></h3><p>Brian Balfour was VP of Growth at HubSpot and later founded Reforge. After studying the companies that passed $100M, he wrote that they did not win on product-market fit alone. They got four fits right, at the same time.</p><ul><li><b>Market ↔ Product:</b> a real problem, for a defined audience, that the product solves.</li><li><b>Product ↔ Channel:</b> products are built to fit channels. Channels don’t bend to products.</li><li><b>Channel ↔ Model:</b> the price decides which channels you can afford.</li><li><b>Model ↔ Market:</b> enough customers, paying enough, to reach the goal.</li></ul><p style="margin-top:10px;color:var(--ink)"><b>The rule that matters:</b> change one, and you have to revisit the other three.</p></div></div>
+<h2>My read of Bo, <em>fit by fit</em></h2><p class="lede" style="margin-bottom:16px">From outside, with the question I’d need answered to confirm each one.</p>
+<div class="grid g2">${[
+['Market ↔ Product',4,'People have 50+ apps and no time. A text is the one interface everyone already uses, from a student athlete to a 72-year-old.','800+ paying customers in the first 30 days is a real signal.','Who retains best after 30 days, and what did they connect first?'],
+['Product ↔ Channel',4,'The product makes things worth posting every day: a morning brief, a Screen Time Score, a run. That is native to creators, UGC and Stories.','Ambassador Program, referral rewards and share cards are already shipped. The founder owns @athlete.','Where did the first 800 paying customers come from?'],
+['Channel ↔ Model',3,'A consumer subscription cannot carry expensive channels. Creators, referrals and share cards fit. Paid ads fit only once payback is proven.','Open: I don’t know the price or the free to paid rate yet.','What is the price, the free to paid rate and the payback today?'],
+['Model ↔ Market',3,'Subscription, Duo and soon Shop. A broad market pays very differently by audience, so the first audience matters more than the total size.','Shop can raise revenue per user without raising the price.','Which audience pays and stays? What does Duo do to retention?']].map(([h,s,a,b,q])=>`<div class="card"><div style="display:flex;justify-content:space-between;align-items:center"><h3>${h}</h3><span title="${s} of 5" style="letter-spacing:3px;color:var(--mint);font-size:13px">${'●'.repeat(s)}<span style="color:var(--line)">${'●'.repeat(5-s)}</span></span></div><p>${a}</p><p>${b}</p><p style="margin-top:12px;padding-top:10px;border-top:.5px solid var(--line);color:var(--ink)"><b>To understand:</b> ${q}</p></div>`).join('')}</div>
+<div class="note">Scores are my outside view <span class="tag a">assumption</span>. The two weaker fits are not problems, they are unknowns: both depend on numbers only Bo has. </div>`,
+
+loops:()=>`<div class="eyebrow">Growth loops</div><h1>Three loops, <em>one number</em></h1><p class="lede">Bo already ships the pieces. The work is connecting them so each new user brings the next one, and measuring it.</p>
+<div class="grid g3">${[['Creator loop',['Creator posts','Viewer installs','Texts Bo','Wins the day','Posts a share card']],['Share loop',['Screen Time Score','Story card','Friend taps','Installs','Gets a score']],['Duo loop',['User pays','Invites their person','Duo plan','Both retain','Both invite']]].map(([h,s])=>`<div class="card"><h3>${h}</h3><div class="loop">${s.map(x=>`<span>${x}</span>`).join('<i>→</i>')}<i>↺</i></div></div>`).join('')}</div>
+<h2>The playbook: a <em>creator community</em>, not a campaign</h2>
+<div class="grid g3">
+<div class="card"><span class="tag">I did this · 2024</span><h3 style="margin-top:10px">MyDose</h3><p>Collab posts with fitness and health creators, plus referrals inside the app.</p><ul><li>Most-downloaded health & fitness app on Apple’s App Store, four months after launch</li><li>120K+ downloads, fully organic</li><li>No paid spend</li></ul>${src('my')}</div>
+<div class="card"><span class="tag">Wispr Flow perfected it</span><h3 style="margin-top:10px">Wispr Flow</h3><p>Started by paying creators per thousand views on secondary accounts, then moved to a roster paid on the ad spend behind their own videos.</p><ul><li>About 500M views in the organic phase, as reported</li><li>A roster of about 50 creators making 500+ ads a month, as reported</li><li>Weekly call with the media buyer; creators see what works</li><li>Creators refer creators</li></ul>${src('wf')}</div>
+<div class="card" style="background:var(--tint)"><span class="tag a">What I’d run at Bo</span><h3 style="margin-top:10px">Bo Creators</h3><p>One community, three tiers, and a pay formula that rewards results.</p><ul><li>Recruit by hand: 200 DMs to health, running and parenting creators to find the first 10</li><li>One group chat, one weekly call, one shared board of winning hooks</li><li>Pay per approved video, then a share of what the video brings</li><li>Best videos become paid ads only after payback is known</li><li>Top creators graduate to @athlete features and brand deals</li></ul></div></div>
+<div class="note">The lesson Wispr Flow reported from its first phase is the one I’d start from: views alone did not become paying users. So the Bo program is measured on installs and paid conversion from day one, not on views.</div>
+<h2>Channels and the loop each one feeds</h2>
+<table><thead><tr><th>Channel</th><th>Job</th><th>Feeds</th><th>First move</th></tr></thead><tbody>${[
+['Creator community','Acquisition at low cost, trust','Creator loop','10 creators, one format, two cycles'],
+['UGC library','Creative volume for every other channel','Creator loop','20 videos of “I texted Bo and…”'],
+['Share cards (Stories)','Free reach from users','Share loop','Weekly Screen Time Score push'],
+['Referral and Duo','Paid users bringing paid users','Duo loop','“Bring your person” offer at checkout'],
+['Bo social accounts','Daily presence, proof','Share loop','Three series on a calendar'],
+['@athlete','Amplifier, 30M+ impressions a month','Creator loop','Four posts with a Bo call to action'],
+['Brand partners','Borrowed audiences','Creator loop','One joint 14-day challenge'],
+['Events and run clubs','Community in real life, content','Duo loop','Sponsor one run club and one cold plunge morning in Miami'],
+['Founder voice','Story and trust','All three','Brandon on LinkedIn and X, 20 minutes a week'],
+['App Store','Capture the demand the rest creates','All three','Screenshots and reviews that match the ads'],
+['Paid UGC ads','Scale what already works','Creator loop','Only after payback is known']].map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td><span class="tag">${r[2]}</span></td><td>${r[3]}</td></tr>`).join('')}</tbody></table>
+<h2>Creator pilot calculator <span class="tag a">assumption</span></h2>
+<div class="card calc"><div id="sliders"></div><div class="out" id="out"></div></div>
+<div class="note">Every input here is my assumption, including the price. Move the sliders with Bo’s real rates and the model becomes the plan.</div>`,
+
+market:()=>`<div class="eyebrow">Market</div><h1>Three categories, <em>one inbox</em></h1><p class="lede">Bo sits where three big habits meet. Each has strong single-purpose players. Nobody owns the place where they overlap, and nobody else does it by text.</p>
+<div class="grid g3">${[['Health tracking','Apple Health, Strava, WHOOP, Oura','They own the data. They are also Bo’s integrations, so they are partners before they are rivals.'],['Social','X, TikTok, Instagram, Strava’s feed','They own attention. Bo’s pitch is the opposite: less screen, more life.'],['Shopping','ShopMy, LTK','They own creator commerce. Bo can attach it to what a person actually does every day.']].map(([h,w,p])=>`<div class="card"><span class="tag">${w}</span><h3 style="margin-top:10px">${h}</h3><p>${p}</p></div>`).join('')}</div>
+<h2>Where Bo wins</h2><div class="grid g2"><div class="card"><h3>The wedge is text</h3><p>No new app to learn. A 72-year-old and a student athlete use it the same way. That is a real marketing line, not a feature.</p></div><div class="card"><h3>The risk is focus</h3><p>Assistant, tracker, feed and shop is a lot to explain in one ad. Marketing has to pick one door per audience and let the product open the rest.</p></div></div>
+<h2>TAM, SAM, SOM: <em>counted in people</em></h2>
+<p>Three regions, three circles. <b>TAM</b> is people who exercise regularly. <b>SAM</b> is people who already use a wearable, because that is who Bo connects to today. <b>SOM</b> is what Bo could win in 24 months, and that one is my guess.</p>
+<div class="seg" id="mreg">${[['all','All three'],['us','United States'],['eu','Europe'],['la','Latin America']].map(([k,l])=>`<button data-r="${k}">${l}</button>`).join('')}</div>
+<div class="card tam"><div class="rings"><div>TAM</div><div>SAM</div><div>SOM</div></div><div id="tam"></div></div>
+<p class="mkn">TAM and SAM circles are drawn to scale by area. SOM is drawn bigger so you can see it. The circles are nested to show size. In real life not every wearable user exercises every week.</p>
+<h3 style="margin-top:26px">By region</h3>
+<table><thead><tr><th>Region</th><th>TAM · exercise regularly</th><th>SAM · use a wearable</th><th>iPhone share</th><th>SAM on iPhone</th></tr></thead><tbody>${['us','eu','la'].map(k=>{const r=MK[k];return`<tr><td><b>${r.n}</b>${k==='la'?'<br><small style="color:var(--mut)">Brazil + Mexico only</small>':''}</td><td class="nm">${ppl(r.tam)} ${r.est?est:''}</td><td class="nm">${ppl(r.sam)} ${r.est?est:''}</td><td class="nm">${(r.ios*100).toFixed(1)}%<br>${ml(r.sc)}</td><td class="nm">${ppl(r.sam*r.ios)} ${est}</td></tr>`}).join('')}<tr class="tot"><td>Total</td><td class="nm">${ppl(MK.all.tam)}</td><td class="nm">${ppl(MK.all.sam)}</td><td class="nm"></td><td class="nm">${ppl(MK.all.iosn)} ${est}</td></tr></tbody></table>
+<div class="note">Bo is iOS only today, so the last column is the part of SAM it can reach now. It is SAM × iPhone share. The share is of mobile web traffic, not of wearable owners, and people with a wearable probably lean more to iPhone. So read that column as a floor. The price is my assumption; Bo does not publish it.</div>
+<h3 style="margin-top:26px">Sources</h3>
+<table><thead><tr><th>Figure</th><th>What it measures</th><th>Publisher</th><th>Year</th><th>Link</th></tr></thead><tbody>${Object.keys(MS).map(k=>{const s=MS[k];return`<tr><td class="nm"><b>${s[2]}</b></td><td>${s[3]}</td><td>${s[4]}</td><td>${s[5]}</td><td>${lk('Open',s[1])}</td></tr>`}).join('')}</tbody></table>
+<p class="mkn"><b>Not found:</b> a survey of exercise or wearable use for all of Latin America, and a count of gym members for the region. <b>Rough spots:</b> Mexico’s exercise rate covers 32 large cities and I applied it to the whole country. Brazil’s wearable share is from 2021 and I applied it to 2024 internet users. Both are marked as estimates.</p>
+<h2>Where Bo sits <span class="tag a">my reading</span></h2>
+<p>Left to right: how much of a healthy day one product covers. Bottom to top: who starts the conversation. I picked these two because Bo’s bet is to win on both at once: do more than a tracker, and reach you by text instead of waiting to be opened.</p>
+<div class="card"><div class="pmw"><div class="py"><span>You open an app</span><span>It texts you</span></div><div class="pmap" id="pmap"><div class="pq"><small>Open space</small></div>${PM.map((c,i)=>`<button class="pd ${c[3]?'p-'+c[3]:''}" data-i="${i}" style="left:${c[1]}%;bottom:${c[2]}%;animation-delay:${200+i*60}ms"><i></i><span>${c[0].replace(' + Fitness+','')}</span></button>`).join('')}</div><div class="px"><span>One job</span><span>Your whole healthy day</span></div></div>
+<div class="pleg"><span><i style="background:var(--mint);border-color:var(--deep)"></i>Bo</span><span><i></i>Trackers and health apps</span><span><i style="background:var(--pur);border-color:#7b35b3"></i>AI assistants</span><span><i style="background:var(--mut)"></i>Creator shopping</span><span>Point at a dot or tap it.</span></div>
+<div class="pcap" id="pcap"></div></div>
+<p class="mkn">Positions are my judgment from public product pages and launch news, not a measured score.</p>
+<div class="grid g3" style="margin-top:14px">${[['Where the open space is','Top right. Wearable apps cover more every year, but you still have to open them. Text assistants come to you, but they know nothing about your body. Nobody else does both.'],['Who is closest','Poke on the channel: same iMessage habit, no health. WHOOP and Google Health on the job: they own the data and are adding AI coaches. ChatGPT Health sits between them with the biggest audience.'],['What Bo must prove','That text beats an app for health, not just that it is new. That people still reply in week 8. And that Bo adds something when your wearable already has its own coach.']].map(([t,p])=>`<div class="card"><h3>${t}</h3><p>${p}</p></div>`).join('')}</div>
+<h3 style="margin-top:26px">The players</h3>
+<table><thead><tr><th>Player</th><th>What it is</th><th>Why I put it there</th><th>One sourced fact</th></tr></thead><tbody>${PM.map(c=>`<tr><td><b>${c[0]}</b></td><td>${c[4]}</td><td>${c[5]}</td><td>${c[0]==='Bo'?src('site'):c[6]?c[6]+'<br>'+lk(c[7][0],c[7][1]):'<span style="color:var(--mut)">No verified figure found.</span>'}</td></tr>`).join('')}</tbody></table>
+<h2>Who to win first <span class="tag a">assumption</span></h2><table><thead><tr><th>Audience</th><th>The door</th><th>Where they are</th></tr></thead><tbody>${[['People who train (runners, gym, wearables)','“Your health data, finally in one text.”','Strava, run clubs, @athlete, wearable communities'],['Busy parents','“A second brain for the household.”','Instagram, parenting creators, school groups'],['Students and young athletes','“Stay on top of deadlines and training.”','TikTok, campus ambassadors, team group chats'],['Older adults','“If you can text, you can use it.”','Family: the Duo plan, bought by their kids']].map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('')}</tbody></table>`,
+
+message:()=>`<div class="eyebrow">Message</div><h1>Win the day, <em>one text at a time</em></h1><p class="lede">The site already has the voice: warm, short, a little italic. I’d keep it and make it sharper per audience.</p>
+<div class="card" style="background:var(--ink);color:#fff;border:0"><span class="tag">Core line, already yours</span><h3 style="font-size:36px;margin-top:12px;font-style:italic">A better life, only one text away.</h3></div>
+<div class="grid g3" style="margin-top:14px">${[['Less screen','Screen Time Score, morning brief. Bo is the app that wants you to close the app.'],['One place','Health, calendar, email, orders. Your apps, finally working together.'],['Just text','Nothing to learn. If it needs your attention, Bo handles it.']].map(([h,p])=>`<div class="card"><h3>${h}</h3><p>${p}</p></div>`).join('')}</div>
+<h2>Lines to test first <span class="tag a">assumption</span></h2><div class="grid g2">${['I texted Bo and my whole week moved.','The healthiest people I know all text the same number.','Your Oura, your calendar and your inbox walk into a group chat.','Mom of two. One text. Dinner ordered, practice moved, bedtime kept.','Your screen time has a score now.','Marathon ready, one text a day.'].map(l=>`<div class="card"><p style="font:400 20px/1.3 var(--serif);font-style:italic;color:var(--ink);margin:0">“${l}”</p></div>`).join('')}</div>`,
+
+engines:()=>`<div class="eyebrow">Execution · community-led growth</div><h1>Five engines, <em>one community</em></h1><p class="lede">UGC, creators, brand partnerships, social and events look like five channels. They are one strategy: community-led growth. We build a community around the product, and the community does the marketing.</p>
+<div class="card clg"><div class="solar"><i class="wave"></i><i class="wave"></i><i class="wave"></i><div class="ring b"><span style="left:93.9%;top:74.0%">Run clubs</span><span style="left:40.8%;top:99.1%">Coffee & cold plunge mornings</span><span style="left:0.4%;top:56.4%">@athlete audience</span><span style="left:28.6%;top:4.8%">Brand partners</span><span style="left:86.4%;top:15.7%">Friends and family</span></div><div class="ring a"><span style="left:100.0%;top:50.0%">Users</span><span style="left:50.0%;top:100.0%">Creators</span><span style="left:0.0%;top:50.0%">Ambassadors</span><span style="left:50.0%;top:0.0%">Athletes</span></div><div class="core">Bo</div></div><div><div class="eyebrow">The strategy</div><h2 class="clgt">Community-led <em>growth</em></h2><p style="font:400 21px/1.25 var(--serif);color:var(--ink);margin:0 0 10px">The community sits around the product.</p><p>Bo is in the middle. The first ring is the people who already use it and talk about it. The second ring is the communities that already exist and that Bo can join, sponsor and serve.</p><ul><li><b>Inner ring, we build:</b> users, creators, ambassadors, athletes.</li><li><b>Outer ring, we join:</b> run clubs, coffee and cold plunge mornings, the @athlete audience, brand partners.</li><li><b>The rule:</b> every engine below must bring people into a ring, not only into a funnel.</li><li><b>The number:</b> members who bring a member.</li></ul></div></div>
+<h2>Where the community <em>already meets</em></h2><div class="grid g2"><div class="card"><span class="tag">Example · Coffee &amp; Chill</span><h3 style="margin-top:10px">Coffee, a cold plunge and no alcohol</h3><p>It started as friends plunging in a backyard in Los Angeles and grew to thousands of people across several cities, as reported, with chapters in Miami and Austin. Morning, sober, social: exactly Bo’s person.</p><ul><li>Sponsor a morning, don’t invent a new event</li><li>Check-in by texting Bo; Bo logs the plunge and sends the photo</li><li>The host becomes an ambassador with a code</li></ul><span class="src">Miami New Times, Time Out Miami, SweatPals</span></div><div class="card"><span class="tag">Focus · run clubs</span><h3 style="margin-top:10px">Run clubs are the new social network</h3><p>They meet every week, they already track everything on Strava, and they post. Bo connects to Strava and has a Social tab.</p><ul><li>Sponsor 5 run clubs in Miami, Austin and NYC: coffee after the run, on Bo</li><li>A club leaderboard inside Bo, so the group chat moves to the product</li><li>Bo events for clubs: a monthly 5K with a wearable partner</li><li>Club captains become paid ambassadors</li></ul><span class="tag a">assumption</span></div></div>
+<h2>The five engines, each with a 5W2H</h2>
+${ENGINES.map((e,i)=>`<details${i?'':' open'}><summary><span class="nm">${i+1}</span><b>${e[0]}</b></summary><div class="dbody"><div style="grid-column:1/-1"><p style="font-size:16px;color:var(--ink)">${e[1]}</p></div><div><h4>First test</h4><p>${e[2]}</p></div><div><h4>What we measure</h4><p>${e[3]}</p><h4 style="margin-top:12px;color:var(--warn)">Kill rule</h4><p>${e[4]}</p></div><div class="w2h">${['What','Why','Who','Where','When','How','How much'].map((k,j)=>`<div><h4>${k}</h4><p>${W[i][j]}</p></div>`).join('')}</div></div></details>`).join('')}
+<div class="note">Dates, owners and budgets in each 5W2H are my assumptions <span class="tag a">assumption</span>. Thresholds are my assumptions. The principle is not: every test has a rule written before it starts.</div>`,
+
+tests:()=>`<div class="eyebrow">Experiments</div><h1>Ten tests, <em>each with a verdict</em></h1><p class="lede">Click a status to move it: backlog, running, keep or kill. It stays saved in this browser.</p>
+<table><thead><tr><th>Experiment</th><th>Engine</th><th>Success looks like <span class="tag a">assumption</span></th><th>Status</th></tr></thead><tbody>${TESTS.map((t,i)=>`<tr><td><b>${t[0]}</b></td><td><span class="tag">${t[1]}</span></td><td>${t[2]}</td><td><button class="st" data-i="${i}"></button></td></tr>`).join('')}</tbody></table>`,
+
+plan:()=>{const C={l:'#147b5d',u:'#20c997',c:'#0078ff',a:'#b772ea',s:'#282828',p:'#fc4c02',e:'#e0a100',v:'#0c8a72'},R=[
+['Team: five questions',[[1,1,'l','1:1s']]],['Customer interviews',[[1,3,'l','20 calls']]],['Tracking and scoreboard',[[1,4,'l','install → paid by source']]],
+['UGC',[[2,4,'u','brief + batch 1'],[5,8,'u','batch 2 and 3'],[9,12,'u','winners only']]],
+['Creator community',[[2,5,'c','recruit first 10'],[6,8,'c','cycle 1'],[9,12,'c','cycle 2, 30 creators']]],
+['@athlete inbound',[[4,7,'a','4 test posts'],[8,13,'a','weekly series']]],
+['Social series',[[3,13,'s','three series on a calendar']]],
+['Brand partnership',[[4,6,'p','pitch 5 partners'],[7,9,'p','first challenge']]],
+['Events',[[7,7,'e','Miami'],[11,11,'e','Miami 2']]],
+['Verdicts and next plan',[[12,13,'v','keep, fix or kill']]]];
+return `<div class="eyebrow">Roadmap</div><h1>First <em>90 days</em></h1><p class="lede">Listen, run, decide. I follow the method from Michael Watkins’ book The First 90 Days: learn before acting, agree on what success means, and secure early wins. By day 90 every channel has a written verdict and a real cost.</p>
+<div class="card" style="overflow-x:auto"><div class="gantt" style="min-width:680px"><div class="ph" style="grid-column:2/6;background:var(--tint);color:var(--deep)">Days 1–30 · Listen</div><div class="ph" style="grid-column:6/10;background:#e5f1ff;color:#0058bd">Days 31–60 · Run</div><div class="ph" style="grid-column:10/15;background:var(--purt);color:#7b35b3">Days 61–90 · Decide</div>
+<div style="grid-row:2"></div>${[...Array(13)].map((_,i)=>`<div class="hd" style="grid-row:2;grid-column:${i+2}">W${i+1}</div>`).join('')}
+${R.map(([l,B],r)=>`<div class="lb" style="grid-row:${r+3}">${l}</div>`+B.map(([a,b,c,t],j)=>`<div class="bar" title="${l}: ${t}, weeks ${a}–${b}" style="grid-row:${r+3};grid-column:${a+1}/${b+2};background:${C[c]};animation-delay:${r*70+j*120}ms">${t}</div>`).join('')).join('')}</div></div>
+<h2>Week one: <em>five questions</em> for everyone on the team</h2><p class="lede" style="margin-bottom:16px">The same five questions to each person, one at a time, as the book suggests. Same questions means I can compare answers and see where the team agrees and where it doesn’t.</p>
+<div class="grid g2 five">${['What are the biggest challenges Bo is facing, or will face soon?','Why is Bo facing those challenges?','What are the most promising growth opportunities nobody is working on yet?','What would have to happen for Bo to capture them?','If you were me, where would you put your attention?'].map(q=>`<div class="card"><h3>${q}</h3></div>`).join('')}<div class="card nonum" style="background:var(--tint)"><h3>What comes out of it</h3><p>A one-page read shared with Brandon by day 10: where everyone agrees, where they don’t, and the three early wins I’ll go after.</p></div></div>
+<h2>Weeks one to three: <em>20 customer interviews</em></h2><div class="grid g2"><div class="card"><span class="tag">Who</span><ul><li>10 paying customers who text Bo most days</li><li>5 who paid and cancelled</li><li>5 who installed and never came back</li><li>A mix of people who train, parents, students and older adults</li></ul></div><div class="card"><span class="tag">What I ask</span><ul><li>What was going on in your life the day you tried Bo?</li><li>Where did you first hear about it?</li><li>What was the first thing Bo did that made you think “ok, this works”?</li><li>What do you use it for every week now?</li><li>What would you miss most if Bo was gone tomorrow?</li><li>Who did you tell, and what did you say?</li><li>What almost made you quit, or did?</li></ul></div></div>
+<div class="note">The interviews feed three things: the focus audience, the words customers use (which become the ads), and the first testimonials for the “Real people” creative line.</div>
+<h2>Checklist</h2><div class="bar" style="height:5px"><i id="pbar"></i></div>
+<div class="grid g3">${PLAN.map((p,j)=>`<div class="card"><span class="tag">${p[0]}</span><h3 style="margin:10px 0 8px">${p[1]}</h3>${p[2].map((x,i)=>`<label class="chk"><input type="checkbox" data-k="${j}-${i}"><span>${x}</span></label>`).join('')}</div>`).join('')}</div>`},
+
+scoreboard:()=>`<div class="eyebrow">Scoreboard</div><h1>Every <em>Monday</em>, eight numbers</h1><p class="lede">Empty on purpose. These are Bo’s numbers, not mine. Type them in and they stay in this browser.</p>
+<div class="grid g4 sb">${SB.map((l,i)=>`<div class="card"><input data-sb="${i}" placeholder="—" aria-label="${l}"><span style="display:block;margin-top:8px;font-size:13px;color:var(--mut)">${l}</span></div>`).join('')}</div>
+<div class="note">North star I’d propose: <b>people who text Bo at least 4 days a week</b>. Installs explain it, revenue follows it. <span class="tag a">assumption</span></div>`,
+
+dose:()=>`<div class="eyebrow">Guga Marion</div><h1>I’ve built <em>this loop</em> before</h1><p class="lede">Same category, same playbook: a health product that grew on creators and referrals. These are my numbers.</p>
+<div class="logos"><span class="me"><img src="img/me/guga.jpg" alt="Guga Marion"><b>Guga Marion</b></span>${['tedx.png','ispo.png','gitex.png','softbank.svg'].map((f,i)=>`<img src="img/me/${f}" alt="${f.split('.')[0]}" style="animation-delay:${i*90}ms">`).join('')}<span class="ac"><img src="img/me/arnold-conference.svg" alt="">Arnold Conference</span><img src="img/me/arnold-classic.svg" alt="Arnold Sports Festival South America" style="height:34px"></div>
+<h2>MyDose · <em>founder and CEO</em></h2>
+<div class="grid g4">${[['#1','Most-downloaded health & fitness app on Apple’s App Store, 4 months after launch'],['120K+','Organic downloads, no paid spend'],['$370K','ARR in the first 12 months'],['~$500K','Raised']].map(([n,l])=>`<div class="card stat"><b>${n}</b><span>${l}</span></div>`).join('')}</div>
+<div class="tw0" style="margin-top:14px"><table><thead><tr><th></th><th>MyDose, what I did</th><th>Bo, what I’d do</th></tr></thead><tbody>${[['Acquisition','Creator collaborations and network effects','Ambassador tiers, creator pilot, @athlete'],['Loop','Referrals inside the product','Share cards, Duo plan, friends'],['Monetization','Subscription, then done-for-you for experts','Subscription, Duo, then Shop'],['Team','Small, founder doing the marketing','Small, marketer working next to the founder']].map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('')}</tbody></table></div>
+<h2>WORC · <em>partner and CMO</em>, employee #5</h2>
+<div class="card worc"><div><img src="img/me/softbank.svg" alt="SoftBank" style="height:22px;margin-bottom:14px"><h3 style="font-size:30px">From five people to a company of almost 150</h3><p>A hiring marketplace for restaurants. I joined as the fifth employee and ran marketing and growth from zero, on both sides of the marketplace.</p></div><div class="grid g2">${[['#5','Employee number'],['~$5M','Raised, $4M of it from SoftBank'],['~1M','Candidates in the base'],['1,000+','Restaurants, from zero'],['120+','People when I left, on the way to 150']].map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('')}</div></div>
+<h2>On <em>stage</em></h2>
+<div class="stage"><figure class="s6"><div class="mos" style="grid-template-columns:1.5fr 1fr;aspect-ratio:2.5/1"><img src="img/me/tedx.jpg" alt="Guga Marion on the TEDx FAAP stage"><img src="img/me/tedx-wellness.jpg" alt="Guga Marion speaking at TEDx Wellness"></div><figcaption><img src="img/me/tedx.png" alt="TEDx"><b>Two TEDx talks</b><span>TEDx FAAP and TEDx Wellness · 2022 and 2025</span></figcaption></figure>
+<figure class="s3"><div class="mos" style="grid-template-columns:1fr 1fr;aspect-ratio:3/2"><img src="img/me/ispo.jpg" alt="Panel at ISPO Munich"><img src="img/me/ispo-panel.jpg" alt="Guga Marion on the ISPO Munich panel"></div><figcaption><img src="img/me/ispo.png" alt="ISPO"><b>ISPO Munich</b><span>Panel: “Communities that last: building the sports ecosystem”</span></figcaption></figure>
+<figure class="s3"><div class="mos" style="grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:1fr 1fr;aspect-ratio:3/2"><img src="img/me/arnold.jpg" alt="Talk at Arnold Conference" style="grid-row:span 2"><img src="img/me/arnold-2.jpg" alt=""><img src="img/me/arnold-1.jpg" alt="" style="grid-row:span 2"><img src="img/me/arnold-3.jpg" alt=""></div><figcaption><img src="img/me/arnold-conference.svg" alt="" style="height:34px"><b>Arnold Conference</b><span>Talk on community: “Alone we’re prey. In a group, we became civilization.”</span></figcaption></figure>
+<figure class="s6 gx"><img src="img/me/gitex-dubai.jpg" alt="Guga Marion with the MyDose team at GITEX Global in Dubai"><figcaption><img src="img/me/gitex.png" alt="GITEX Global" style="height:34px"><b>GITEX Global, Dubai</b><span>With MyDose on the show floor, Dubai, United Arab Emirates</span></figcaption></figure></div>
+<div class="note">The ISPO panel was about community and sport, the exact overlap between Bo and @athlete.</div>
+<h2>Before that</h2><div class="grid g3">${[['Deploy UX','A company we built. We used account-based marketing to reach big brands, then ran the UX and conversion of their e-commerce: New Balance, The North Face, Sephora and Kipling.'],['Maestro ABM','Co-founder, now advisor. An account-based marketing platform, backed by SaaSholic, about $1M raised.'],['Teaching','MBA professor of Growth Hacking at FAAP for seven years.']].map(([h,p])=>`<div class="card"><h3>${h}</h3><p>${p}</p></div>`).join('')}</div>`,
+};
+{const O={...V},sub=k=>`<div class="sub" id="s-${k}">${O[k]().replace('<h1>','<h2 class="big">').replace('</h1>','</h2>')}</div>`,
+jump=L=>`<div class="jump">${L.map(([k,l])=>`<button data-j="${k}">${l}</button>`).join('')}</div>`,
+mix=(k,L,parts)=>()=>{const s=O[k](),i=s.indexOf('</p>')+4;return s.slice(0,i)+jump(L)+s.slice(i)+parts.map(sub).join('')};
+V.loops=mix('loops',[['top','Loops and channels'],['athlete','@athlete inbound']],['athlete']);
+V.brand=mix('brand',[['top','Brand'],['message','Message'],['culture','Culture']],['message','culture']);
+V.engines=mix('engines',[['top','Engines'],['tests','Experiments'],['scoreboard','Scoreboard']],['tests','scoreboard']);
+['athlete','message','tests','scoreboard','culture'].forEach(k=>delete V[k])}
+const ALIAS={culture:'brand',athlete:'loops',message:'brand',tests:'engines',scoreboard:'engines'};
+/* ---------- shell ---------- */
+$('#navs').innerHTML=GROUPS.map(([g,L])=>`<div class="${g==='Internal'?'internal':''}" style="display:contents"><div class="grp ${g==='Internal'?'internal':''}">${g}</div><nav class="${g==='Internal'?'internal':''}" aria-label="${g}">${L.map(([k,l])=>`<a href="#${k}" data-v="${k}"><i></i>${l}${k==='interview'?'<span class="lock">private</span>':''}</a>`).join('')}</nav></div>`).join('');
+const present=false;
+function route(){let k=location.hash.slice(1),to=ALIAS[k];if(to)k=to;if(!V[k]||(present&&k==='interview'))k='command';$('#main').innerHTML=`<div class="view">${V[k]()}</div><footer>Prepared by Guga Marion for a conversation with Bo, December 2026. Public sources and my own assumptions, labeled. Not an official Bo document.</footer>`;$$('nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===k));scrollTo(0,0);$$('.view table').forEach(t=>{const w=document.createElement('div');w.className='tw';t.replaceWith(w);w.append(t)});$$('.view .card,.view details,.view .tw,.view .note').forEach((e,i)=>{e.classList.add('rv');e.style.animationDelay=Math.min(i*45,450)+'ms'});(INIT[k]||(()=>{}))();if(k==='engines'){INIT.tests();INIT.scoreboard()}$$('.jump button').forEach(b=>b.onclick=()=>{const e=b.dataset.j==='top'?$('.view'):$('#s-'+b.dataset.j);e&&e.scrollIntoView({behavior:'smooth',block:'start'})});if(to){const e=$('#s-'+location.hash.slice(1));e&&e.scrollIntoView()}}
+const fmt=n=>Math.round(n).toLocaleString('en-US');
+const INIT={
+command(){
+  const T=[['bo','Good morning, Brandon ☀ One thing in your brief today.'],['me','Go.'],['bo','A marketer worth a call. Took a health app to #1 on Apple’s App Store with creators and referrals. No paid.'],['me','Where is he?'],['bo','Orlando. He can be in Miami.'],['me','Book it.']];
+  const ph=$('#phone');let i=0;const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  (function next(){if(!ph.isConnected||i>=T.length)return;const[w,t]=T[i++];const b=document.createElement('div');b.className='bub '+w;ph.append(b);
+    if(w==='bo'&&!reduce){b.innerHTML='<span class="dots"><i></i><i></i><i></i></span>';setTimeout(()=>{b.textContent=t;setTimeout(next,750)},950)}else{b.textContent=t;setTimeout(next,reduce?0:750)}})();
+  $$('[data-n]').forEach(el=>{const to=+el.dataset.n;if(reduce){el.textContent=to;return}const t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1100),e=1-Math.pow(1-p,3);el.textContent=Math.round(to*e);if(p<1&&el.isConnected)requestAnimationFrame(f)})(t0)});
+},
+loops(){
+  const P=[['creators','Creators in the pilot',5,100,30,1],['videos','Videos per creator',1,10,4,1],['views','Average views per video',1000,100000,20000,1000],['inst','View → install, %',0.1,2,0.4,0.1],['paid','Install → paid, %',1,25,8,1],['price','Price per month, $',5,40,15,1],['fee','Cost per video, $',0,1000,150,25]];
+  const v=store.get('calc',{});
+  $('#sliders').innerHTML=P.map(([k,l,a,b,d,s])=>`<label class="sl"><span>${l}</span><output id="o-${k}"></output><input type="range" id="i-${k}" min="${a}" max="${b}" step="${s}" value="${v[k]??d}"></label>`).join('');
+  const calc=()=>{const g={};P.forEach(([k])=>{g[k]=+$('#i-'+k).value;$('#o-'+k).textContent=fmt(g[k])===String(g[k])||g[k]>=1000?fmt(g[k]):g[k]});store.set('calc',g);
+    const vids=g.creators*g.videos,views=vids*g.views,inst=views*g.inst/100,pay=inst*g.paid/100,cost=vids*g.fee;
+    $('#out').innerHTML=[['Total views',fmt(views)],['Installs',fmt(inst)],['New paying customers',fmt(pay)],['New MRR','$'+fmt(pay*g.price)],['Cost per paying customer',pay?'$'+fmt(cost/pay):'—']].map(([l,n])=>`<div><span>${l}</span><b>${n}</b></div>`).join('')};
+  $('#sliders').oninput=calc;calc();
+},
+company(){
+  const P=[['pay','Paying customers today',800,10000,2000,100],['price','Average price per month, $',5,40,15,1]],v=store.get('rev',{});
+  $('#rev').innerHTML=P.map(([k,l,a,b,d,s])=>`<label class="sl"><span>${l}</span><output id="ro-${k}"></output><input type="range" id="ri-${k}" min="${a}" max="${b}" step="${s}" value="${v[k]??d}"></label>`).join('')+'<p style="margin:6px 0 0;font-size:13px;color:var(--mut)">Low end, 800 customers: the public figure for the first 30 days. “1000’s” suggests 2,000 or more.</p>';
+  const calc=()=>{const g={};P.forEach(([k])=>{g[k]=+$('#ri-'+k).value;$('#ro-'+k).textContent=k==='price'?'$'+g[k]:fmt(g[k])});store.set('rev',g);
+    $('#revout').innerHTML=[['MRR','$'+fmt(g.pay*g.price)],['ARR','$'+fmt(g.pay*g.price*12)],['Spent to date, public','under $350K']].map(([l,n])=>`<div><span>${l}</span><b>${n}</b></div>`).join('')};
+  $('#rev').oninput=calc;calc()},
+market(){
+  const v=store.get('mkt',{reg:'all',som:100,price:15}),R=$$('.rings div');let reg=MK[v.reg]?v.reg:'all';
+  const m=n=>n>=1e9?'$'+(n/1e9).toFixed(1)+'B':n>=1e6?'$'+(n/1e6).toFixed(n<1e7?1:0)+'M':'$'+Math.round(n/1e3)+'K',pay=(n,p)=>'If all of them paid: '+m(n*p)+' a month, '+m(n*p*12)+' a year';
+  const draw=()=>{const r=MK[reg],io=reg==='all'?r.iosn:r.sam*r.ios;
+    $$('#mreg button').forEach(b=>b.classList.toggle('sel',b.dataset.r===reg));
+    const row=(k,d,mt,ss,n)=>`<div class="row"><b>${k}</b><small>${d}<i>${mt}</i><em id="m-${k}"></em>${ss.map(ml).join('')}${r.est?est:''}</small><output>${ppl(n)} people</output></div>`;
+    $('#tam').innerHTML=row('TAM',r.td,r.tm,r.ts,r.tam)+row('SAM',r.sd+' On iPhone today: about '+ppl(io)+'.',r.sm,r.ss,r.sam)+`<div class="row"><b>SOM</b><small>People Bo could win in 24 months with creators, @athlete and partners.<i id="m-sh"></i><em id="m-SOM"></em><span class="tag a">assumption</span></small><output id="t-som"></output><input type="range" id="r-som" aria-label="SOM, people" min="10" max="1000" step="10" value="${v.som}"></div><div class="row"><b>PRICE</b><small>Per month, in dollars. <span class="tag a">assumption</span></small><output id="t-price"></output><input type="range" id="r-price" aria-label="Price per month" min="5" max="40" value="${v.price}"></div>`;
+    const w=Math.sqrt(r.sam/r.tam)*100+'%';R[1].style.width=R[1].style.height=w;calc()},
+  calc=()=>{const r=MK[reg],io=reg==='all'?r.iosn:r.sam*r.ios;v.som=+$('#r-som').value;v.price=+$('#r-price').value;v.reg=reg;store.set('mkt',v);
+    $('#m-TAM').textContent=pay(r.tam*1e6,v.price);$('#m-SAM').textContent=pay(r.sam*1e6,v.price);$('#m-SOM').textContent=pay(v.som*1e3,v.price);
+    $('#t-som').textContent=(v.som>=1000?'1M':v.som+'K')+' people';$('#t-price').textContent='$'+v.price+' a month';
+    $('#m-sh').textContent='That is '+(v.som/(io*1e3)*100).toFixed(2)+'% of wearable users on iPhone in this view.'};
+  $('#tam').oninput=calc;$('#mreg').onclick=e=>{const b=e.target.closest('button');if(b){reg=b.dataset.r;draw()}};draw();
+  const cap=i=>{const c=PM[i];$$('.pd').forEach(d=>d.classList.toggle('p-on',+d.dataset.i===i));$('#pcap').innerHTML=`<b>${c[0]}</b>${c[4]} ${c[5]}`};
+  $$('.pd').forEach(d=>{const i=+d.dataset.i;d.onmouseenter=d.onfocus=d.onclick=()=>cap(i)});cap(0)},
+tests(){const L=['Backlog','Running','Keep','Kill'],st=store.get('tests',{});$$('.st').forEach(b=>{const set=s=>{b.dataset.s=s;b.textContent=L[s]};set(st[b.dataset.i]||0);b.onclick=()=>{const s=(+b.dataset.s+1)%4;st[b.dataset.i]=s;store.set('tests',st);set(s)}})},
+plan(){const st=store.get('plan',{}),all=$$('.chk input'),bar=()=>{$('#pbar').style.width=100*all.filter(c=>c.checked).length/all.length+'%'};all.forEach(c=>{c.checked=!!st[c.dataset.k];c.onchange=()=>{st[c.dataset.k]=c.checked;store.set('plan',st);bar()}});requestAnimationFrame(bar)},
+scoreboard(){const st=store.get('sb',{});$$('[data-sb]').forEach(i=>{i.value=st[i.dataset.sb]||'';i.oninput=()=>{st[i.dataset.sb]=i.value;store.set('sb',st)}})},
+};
+$('#main').addEventListener('pointermove',e=>{const c=e.target.closest('.card');if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')});
+addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
